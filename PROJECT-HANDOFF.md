@@ -190,15 +190,15 @@ move them to a tracked folder like `tools/generators/`.)
 10. **2026-12-15:** CEO / leadership content removed from the whole site at the owner's request: the CEO message section on `about.html` (photo, quote, name, dummy phone and ceo@qpaix.com) and its CSS; "founder" / "CEO" lines on Careers and Life at Qpaix (via their generators). Clients' own titles in case-study testimonials (e.g. "CEO, Farmer Producer Company") were kept, as they are not about Qpaix. `docs/cms-fields.md` section renumbered (no CEO module). Privacy Policy and Terms built with `build-legal.js`. Checked in the browser at 1366, 768 and 375 px: no sideways scroll, no console errors.
 11. **2026-12-15:** demo admin panel built in `admin/` + "Admin Login" link in the footer bottom bar (`js/components.js`, pill and light footers). Checked at 1366, 768 and 375 px: login (wrong + right password), add / edit / delete / status switch / image upload, logout and the login guard. Test data was cleared afterwards.
 12. **2026-12-15:** contact form connected to hr@qpaix.com (Option 2: Vercel function + Resend). Tested locally: function unit cases (missing key 503, invalid 422, honeypot/too-fast ignored, Resend failure 502, escaping, auto-reply only with a verified sender) and the form end to end in dry-run, desktop + mobile. Real sending is only testable on Vercel after the owner adds RESEND_API_KEY. Privacy Policy lists Resend.
+13. **2026-12-15:** `.vercelignore` added (PROJECT-HANDOFF.md, docs/). All work committed, merged with the GitHub web uploads (kept local) and pushed. Next for the owner: Resend account + `RESEND_API_KEY` in Vercel (see docs/contact-form-setup.md).
 
 ---
 
 ## 9. Current status & what is left
 
-**Nothing from 2026-12-11 onwards is committed.** Uncommitted: contact.html, css/style.css, docs/cms-fields.md, index.html,
-js/components.js, index-v2.html (deleted → archived), about.html, and new: api/, docs/contact-form-setup.md, admin/, PROJECT-HANDOFF.md, privacy-policy.html, terms.html, _archive/version-1/, careers.html,
-services.html, services/, portfolio.html, portfolio/, industries.html, team.html, js/careers.js, js/portfolio.js, js/team.js, img/life/.
-The owner commits and pushes.
+**2026-12-15: everything was committed and pushed to GitHub `main` by Claude at the owner's request** (commit ee49e75 + merge 6b5915d). The two GitHub web uploads of the same day were older copies of the same files; the local versions were kept (verified: no content difference). Vercel deployed it in ~20 s; checked live: all pages 200, `/api/contact` answers (503 until `RESEND_API_KEY` is set), `PROJECT-HANDOFF.md` and `docs/` return 404 thanks to `.vercelignore`.
+The GitHub repo is **public**, so everything in it (including the demo admin password in `admin/js/admin-auth.js`) can be read there.
+Default rule stays: do not push unless the owner asks.
 
 ### Pages still to build
 None. All pages linked from the header and footer exist (2026-12-15). Next phase: backend / admin panel.
