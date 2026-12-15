@@ -75,7 +75,9 @@
     { key: 'v1', label: 'Version 1', desc: 'Classic navy hero', href: 'index-v2.html' },
     { key: 'v2', label: 'Version 2', desc: 'Image slider, rounded header', href: 'index.html' },  ];
   const NAV = [
-    { key: 'home', label: 'Home', href: 'index.html', children: HOME_VERSIONS },
+    // Home versions dropdown hidden on 2026-12-11 (Version 1 archived in _archive/version-1).
+    // To show it again: add  children: HOME_VERSIONS  back to this item.
+    { key: 'home', label: 'Home', href: 'index.html' },
     { key: 'about', label: 'About', href: 'about.html' },
     { key: 'services', label: 'Services', href: 'services.html', mega: true },
     { key: 'industries', label: 'Industries', href: 'industries.html' },
@@ -111,15 +113,12 @@
   const megaPanel = `
         <div id="mega-services" class="mega-panel absolute left-1/2 top-full ${panelPad} w-[min(880px,calc(100vw-2rem))] -translate-x-1/2" hidden>
           <div class="card ${panelRound} shadow-lift p-3 grid grid-cols-[1fr_260px] gap-3">
-            <div>
-              <div class="grid grid-cols-2 gap-1">${megaItems}</div>
-              <a href="${url('services.html')}" class="mt-1 mx-3 mb-1 inline-flex items-center gap-1 text-sm font-semibold text-navy-900 hover:text-accent-600">View all services ${svg(ICON.arrow, 'w-4 h-4')}</a>
-            </div>
+            <div class="grid grid-cols-2 gap-1 content-start">${megaItems}</div>
             <div class="${isPill ? 'rounded-2xl' : 'rounded-xl'} bg-navy-900 bg-grid text-white p-6 flex flex-col">
-              <span class="badge bg-white/10 text-accent-300 self-start">Free consultation</span>
-              <p class="mt-4 font-heading text-xl font-bold leading-snug">Not sure which service fits your idea?</p>
-              <p class="mt-2 text-sm text-navy-100">Talk to our team for 30 minutes. No cost, no commitment.</p>
-              <a href="${url('contact.html')}" class="btn btn-accent btn-sm mt-auto self-start ${isPill ? 'btn-pill' : ''}">Book a Free Call</a>
+              <span class="badge bg-white/10 text-accent-300 self-start">${SERVICES.length} services, one team</span>
+              <p class="mt-4 font-heading text-xl font-bold leading-snug">Explore everything we do</p>
+              <p class="mt-2 text-sm text-navy-100">Software, AI, data, cloud, IoT, drones and security, all on one page.</p>
+              <a href="${url('services.html')}" class="btn btn-accent btn-sm mt-auto self-start ${isPill ? 'btn-pill' : ''}">View all services ${svg(ICON.arrow, 'w-4 h-4')}</a>
             </div>
           </div>
         </div>`;
@@ -161,7 +160,7 @@
     if (!n.mega && !n.children) return `<a href="${url(n.href)}" class="${cls}">${n.label}</a>`;
     const items = n.mega
       ? SERVICES.map((s) => `<a href="${url(s.href)}" class="flex items-center gap-3 rounded-lg px-2 py-2.5 text-[15px] text-ink/80 hover:bg-canvas"><span class="text-accent-600">${svg(ICON[s.icon], 'w-5 h-5')}</span>${s.title}</a>`).join('')
-        + `<a href="${url('services.html')}" class="block px-2 py-2.5 text-sm font-semibold text-accent-600">View all services →</a>`
+        + `<a href="${url('services.html')}" class="btn btn-outline btn-sm w-full mt-2 ${isPill ? 'btn-pill' : ''}">View all services ${svg(ICON.arrow, 'w-4 h-4')}</a>`
       : n.children.map((v) => `<a href="${url(v.href)}" class="flex items-center justify-between rounded-lg px-2 py-2.5 text-[15px] ${v.key === currentVersion ? 'text-accent-600 font-semibold' : 'text-ink/80'} hover:bg-canvas">${v.label}<span class="text-xs text-muted font-normal">${v.desc}</span></a>`).join('');
     return `
       <div>
@@ -349,6 +348,7 @@
           <ul class="flex flex-wrap gap-x-6 gap-y-2">
             <li><a href="${url('privacy-policy.html')}" class="hover:text-white">Privacy Policy</a></li>
             <li><a href="${url('terms.html')}" class="hover:text-white">Terms &amp; Conditions</a></li>
+            <li><a href="${url('admin/index.html')}" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 hover:text-white">${svg('<rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>', 'w-3.5 h-3.5')}Admin Login</a></li>
           </ul>`;
 
   // ----- Classic footer (Version 1 and inner pages) -----
@@ -537,6 +537,7 @@
           <ul class="flex flex-wrap gap-x-6 gap-y-2">
             <li><a href="${url('privacy-policy.html')}" class="u-link hover:text-navy-900">Privacy Policy</a></li>
             <li><a href="${url('terms.html')}" class="u-link hover:text-navy-900">Terms &amp; Conditions</a></li>
+            <li><a href="${url('admin/index.html')}" target="_blank" rel="noopener" class="u-link hover:text-navy-900">Admin Login</a></li>
           </ul>
         </div>
       </div>

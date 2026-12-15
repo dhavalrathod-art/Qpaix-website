@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Admin Login | Qpaix</title>
+  <link rel="icon" type="image/png" href="../img/Qpaix-logo.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+  <script src="../js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<!-- ADMIN LOGIN (front-end demo). No real security: the login is checked in the browser only.
+     The real login will come with the CMS (see PROJECT-HANDOFF.md). -->
+<body class="bg-canvas">
+  <main class="min-h-screen grid lg:grid-cols-[1.05fr_1fr]">
+
+    <!-- Brand panel -->
+    <section class="relative overflow-hidden bg-navy-950 bg-grid text-white px-6 sm:px-10 lg:px-14 py-10 lg:py-14 flex flex-col">
+      <div class="absolute -top-40 -right-32 w-[520px] h-[520px] rounded-full bg-accent-500/20 blur-3xl"></div>
+      <div class="absolute -bottom-56 -left-40 w-[460px] h-[460px] rounded-full bg-accent-500/10 blur-3xl"></div>
+      <div class="relative flex items-center justify-between gap-4">
+        <img src="../img/Qpaix-logo.png" alt="Qpaix" class="h-7 w-auto brightness-0 invert">
+        <a href="../index.html" class="inline-flex items-center gap-2 text-sm text-navy-100 hover:text-white transition-colors">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
+          Back to website
+        </a>
+      </div>
+      <div class="relative mt-12 lg:mt-auto lg:mb-auto max-w-lg">
+        <span class="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/[0.06] px-4 py-2 text-sm"><span class="w-1.5 h-1.5 rounded-full bg-accent-400"></span>Qpaix website admin</span>
+        <h1 class="mt-6 text-4xl sm:text-5xl font-extrabold tracking-tight leading-[1.08]">Manage your website, <span class="text-gradient">no code needed</span></h1>
+        <p class="mt-5 text-lg text-navy-100 leading-relaxed">Add, edit or remove blog posts, projects, team members and job openings in a few clicks.</p>
+        <ul class="mt-8 hidden sm:grid grid-cols-2 gap-3 text-sm">
+          <li class="flex items-center gap-3 rounded-2xl border border-white/10 bg-white/[0.04] p-3.5"><span class="w-9 h-9 rounded-xl bg-accent-500 text-navy-950 grid place-items-center"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg></span>Blog posts</li>
+          <li class="flex items-center gap-3 rounded-2xl border border-white/10 bg-white/[0.04] p-3.5"><span class="w-9 h-9 rounded-xl bg-accent-500 text-navy-950 grid place-items-center"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></span>Portfolio</li>
+          <li class="flex items-center gap-3 rounded-2xl border border-white/10 bg-white/[0.04] p-3.5"><span class="w-9 h-9 rounded-xl bg-accent-500 text-navy-950 grid place-items-center"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>Team members</li>
+          <li class="flex items-center gap-3 rounded-2xl border border-white/10 bg-white/[0.04] p-3.5"><span class="w-9 h-9 rounded-xl bg-accent-500 text-navy-950 grid place-items-center"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 7h-4V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2Z"/></svg></span>Job openings</li>
+        </ul>
+      </div>
+      <p class="relative mt-10 text-xs text-navy-300">© <span data-year></span> Qpaix Infitech Private Limited</p>
+    </section>
+
+    <!-- Login form -->
+    <section class="flex items-center justify-center px-5 sm:px-10 py-12">
+      <div class="w-full max-w-md">
+        <h2 class="text-3xl font-extrabold text-navy-900 tracking-tight">Welcome back</h2>
+        <p class="mt-2 text-muted">Sign in to open the admin dashboard.</p>
+
+        <form class="mt-8 grid gap-5" novalidate data-login-form>
+          <div>
+            <label class="field-label" for="l-email">Email</label>
+            <input id="l-email" name="email" type="email" class="field" autocomplete="username" placeholder="you@qpaix.com" required>
+          </div>
+          <div>
+            <div class="flex items-center justify-between">
+              <label class="field-label" for="l-pass">Password</label>
+            </div>
+            <div class="relative">
+              <input id="l-pass" name="password" type="password" class="field pr-12" autocomplete="current-password" placeholder="Your password" required>
+              <button type="button" class="absolute right-2 top-1/2 -translate-y-1/2 w-9 h-9 rounded-lg grid place-items-center text-muted hover:text-navy-900" aria-label="Show password" data-toggle-pass>
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+              </button>
+            </div>
+          </div>
+          <label class="flex items-center gap-3 text-sm text-muted cursor-pointer">
+            <input type="checkbox" name="remember" class="w-4 h-4 rounded border-line accent-[#042439]">
+            Keep me signed in on this device
+          </label>
+          <p class="hidden rounded-xl bg-red-50 border border-red-200 px-4 py-3 text-sm text-red-700" role="alert" data-login-error>Wrong email or password. Please try again.</p>
+          <button type="submit" class="btn btn-primary btn-pill w-full justify-center py-3.5">Sign in</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/admin-auth.js"></script>
+  <script>
+    (function () {
+      const A = window.QpaixAuth;
+      if (A.isLoggedIn()) { location.replace('dashboard.html'); return; }
+      document.querySelector('[data-year]').textContent = new Date().getFullYear();
+      const form = document.querySelector('[data-login-form]');
+      const err = document.querySelector('[data-login-error]');
+      document.querySelector('[data-toggle-pass]').addEventListener('click', (e) => {
+        const show = form.password.type === 'password';
+        form.password.type = show ? 'text' : 'password';
+        e.currentTarget.setAttribute('aria-label', show ? 'Hide password' : 'Show password');
+      });
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (A.login(form.email.value, form.password.value, form.remember.checked)) location.href = 'dashboard.html';
+        else { err.classList.remove('hidden'); form.password.focus(); }
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Life at Qpaix | Culture, Celebrations &amp; Team Outings – Ahmedabad</title>
+  <meta name="description" content="See what it is like to work at Qpaix in Ahmedabad: our culture, festivals, team trips, awards and a normal day in the office.">
+  <link rel="icon" type="image/png" href="img/Qpaix-logo.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <script>document.documentElement.classList.add('js-reveal');</script>
+  <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+  <script src="js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .lf-photo img { transition: transform .8s cubic-bezier(.4,0,.2,1); }
+    .lf-photo:hover img { transform: scale(1.05); }
+    .lf-filter[aria-pressed="true"] { background:#042439; color:#fff; border-color:#042439; }
+    .no-scrollbar { scrollbar-width: none; } .no-scrollbar::-webkit-scrollbar { display: none; }
+    /* Lightbox */
+    #lightbox { background: rgba(2,22,36,.92); }
+    #lightbox:not([hidden]) { display: flex; }
+  </style>
+</head>
+<!-- LIFE AT QPAIX (Version 2 design). admin: see "Life at Qpaix" in docs/cms-fields.md -->
+<body data-page="team" data-header="pill" class="bg-canvas">
+
+  <div id="site-header"></div>
+
+  <main id="main">
+
+    <!-- ===================== 1. HERO + PHOTO COLLAGE ===================== -->
+    <section class="relative overflow-hidden bg-navy-950 bg-grid text-white">
+      <div class="absolute -top-40 -right-32 w-[520px] h-[520px] rounded-full bg-accent-500/20 blur-3xl"></div>
+      <div class="absolute -bottom-56 -left-40 w-[460px] h-[460px] rounded-full bg-accent-500/10 blur-3xl"></div>
+      <div class="container relative pt-32 md:pt-40 pb-28 md:pb-32">
+        <nav aria-label="Breadcrumb" class="text-sm text-navy-100">
+          <ol class="flex flex-wrap items-center gap-2">
+            <li><a href="index.html" class="hover:text-white">Home</a></li>
+            <li aria-hidden="true" class="text-accent-400">/</li>
+            <li aria-current="page" class="text-white font-medium">Life at Qpaix</li>
+          </ol>
+        </nav>
+        <div class="mt-5 grid gap-12 lg:grid-cols-[1fr_1.05fr] lg:items-center">
+          <div>
+            <span class="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-4 py-1.5 text-sm font-medium"><span class="w-1.5 h-1.5 rounded-full bg-accent-400"></span>Life at Qpaix</span>
+            <h1 class="mt-5 text-4xl sm:text-5xl lg:text-[64px] font-extrabold tracking-tight leading-[1.05]">Great work, <span class="text-gradient">great people</span></h1>
+            <p class="mt-5 max-w-xl text-lg text-navy-100 leading-relaxed">We build software all week, and we celebrate together just as hard. Festivals, trips, awards and a lot of tea: this is what a year at Qpaix looks like.</p>
+            <div class="mt-8 flex flex-wrap gap-3">
+              <a href="careers.html#openings" class="btn btn-accent btn-pill pl-6 pr-1.5 py-1.5 group">
+                See open roles
+                <span class="w-9 h-9 rounded-full bg-navy-950 text-accent-400 grid place-items-center transition-transform duration-500 group-hover:rotate-[-45deg]"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+              </a>
+              <a href="#gallery" class="btn btn-outline-light btn-pill">View photos</a>
+            </div>
+          </div>
+          <!-- admin: 3 hero photos -->
+          <div class="grid grid-cols-5 grid-rows-2 gap-3 h-[340px] sm:h-[420px]">
+            <div class="col-span-3 row-span-2 rounded-[1.75rem] overflow-hidden"><img src="img/life/festive-2.jpg" alt="Qpaix team at a festive celebration" class="w-full h-full object-cover" fetchpriority="high"></div>
+            <div class="col-span-2 rounded-[1.75rem] overflow-hidden"><img src="img/life/lonavala.jpg" alt="Qpaix team trip to Lonavala" class="w-full h-full object-cover"></div>
+            <div class="col-span-2 rounded-[1.75rem] overflow-hidden"><img src="img/life/holi-1.jpg" alt="Holi celebration at Qpaix" class="w-full h-full object-cover"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 2. STATS (overlapping card) ===================== -->
+    <section>
+      <div class="container -mt-16 md:-mt-20 relative">
+        <ul class="card rounded-[2rem] p-2.5 shadow-lift grid grid-cols-2 lg:grid-cols-4 gap-2">
+          <li class="rounded-[1.5rem] bg-canvas p-5 md:p-6"><span class="block font-heading text-3xl md:text-4xl font-extrabold text-navy-900"><span data-count="15">15</span><span class="text-accent-500">+</span></span><span class="mt-1 block text-sm text-muted">Team members</span></li>
+          <li class="rounded-[1.5rem] bg-canvas p-5 md:p-6"><span class="block font-heading text-3xl md:text-4xl font-extrabold text-navy-900"><span data-count="10">10</span><span class="text-accent-500">+</span></span><span class="mt-1 block text-sm text-muted">Celebrations a year</span></li>
+          <li class="rounded-[1.5rem] bg-canvas p-5 md:p-6"><span class="block font-heading text-3xl md:text-4xl font-extrabold text-navy-900"><span data-count="2">2</span><span class="text-accent-500"></span></span><span class="mt-1 block text-sm text-muted">Team trips a year</span></li>
+          <li class="rounded-[1.5rem] bg-canvas p-5 md:p-6"><span class="block font-heading text-3xl md:text-4xl font-extrabold text-navy-900"><span data-count="12">12</span><span class="text-accent-500"></span></span><span class="mt-1 block text-sm text-muted">Star awards a year</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== 3. CULTURE ===================== -->
+    <section>
+      <div class="container py-20 md:py-28">
+        <div class="grid gap-6 lg:grid-cols-2 lg:items-end" data-reveal>
+          <div>
+            <span class="eyebrow">Our culture</span>
+            <h2 class="mt-4 text-3xl md:text-[44px] font-extrabold text-navy-900 tracking-tight leading-[1.1]">A small team that feels like family</h2>
+          </div>
+          <p class="text-lg text-muted lg:pb-2">Six simple things that make Qpaix a good place to learn, build and grow.</p>
+        </div>
+        <div class="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <div class="card card-hover group p-7 rounded-[1.75rem]" data-reveal>
+            <div class="flex items-start justify-between">
+              <span class="icon-fill w-14 h-14 rounded-2xl bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></span>
+              <span class="font-heading text-sm font-bold text-navy-200">01</span>
+            </div>
+            <h3 class="mt-6 text-xl font-bold text-navy-900">Learn every day</h3>
+            <p class="mt-2 text-muted leading-relaxed">Weekly learning hour, shared courses and code reviews that help everyone grow.</p>
+          </div>
+          <div class="card card-hover group p-7 rounded-[1.75rem]" data-reveal>
+            <div class="flex items-start justify-between">
+              <span class="icon-fill w-14 h-14 rounded-2xl bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
+              <span class="font-heading text-sm font-bold text-navy-200">02</span>
+            </div>
+            <h3 class="mt-6 text-xl font-bold text-navy-900">Ownership</h3>
+            <p class="mt-2 text-muted leading-relaxed">You own your work from idea to launch, and your ideas are heard.</p>
+          </div>
+          <div class="card card-hover group p-7 rounded-[1.75rem]" data-reveal>
+            <div class="flex items-start justify-between">
+              <span class="icon-fill w-14 h-14 rounded-2xl bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/></svg></span>
+              <span class="font-heading text-sm font-bold text-navy-200">03</span>
+            </div>
+            <h3 class="mt-6 text-xl font-bold text-navy-900">Open doors</h3>
+            <p class="mt-2 text-muted leading-relaxed">Talk to anyone, from your team lead to the management. No long chains, no politics.</p>
+          </div>
+          <div class="card card-hover group p-7 rounded-[1.75rem]" data-reveal>
+            <div class="flex items-start justify-between">
+              <span class="icon-fill w-14 h-14 rounded-2xl bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span>
+              <span class="font-heading text-sm font-bold text-navy-200">04</span>
+            </div>
+            <h3 class="mt-6 text-xl font-bold text-navy-900">Work-life balance</h3>
+            <p class="mt-2 text-muted leading-relaxed">Fixed office hours and planned work, so evenings stay yours.</p>
+          </div>
+          <div class="card card-hover group p-7 rounded-[1.75rem]" data-reveal>
+            <div class="flex items-start justify-between">
+              <span class="icon-fill w-14 h-14 rounded-2xl bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/><path d="M3.2 12h4.3l1.5-3 3 6 1.5-3h7.3"/></svg></span>
+              <span class="font-heading text-sm font-bold text-navy-200">05</span>
+            </div>
+            <h3 class="mt-6 text-xl font-bold text-navy-900">Celebrate together</h3>
+            <p class="mt-2 text-muted leading-relaxed">Festivals, birthdays and wins are always celebrated as one team.</p>
+          </div>
+          <div class="card card-hover group p-7 rounded-[1.75rem]" data-reveal>
+            <div class="flex items-start justify-between">
+              <span class="icon-fill w-14 h-14 rounded-2xl bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.5 8.5-5-5L2 17"/><path d="M16 7h6v6"/></svg></span>
+              <span class="font-heading text-sm font-bold text-navy-200">06</span>
+            </div>
+            <h3 class="mt-6 text-xl font-bold text-navy-900">Grow with us</h3>
+            <p class="mt-2 text-muted leading-relaxed">Clear goals, regular feedback and real chances to lead projects.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 4. PHOTO GALLERY (admin: gallery[] = photo, caption, category) ===================== -->
+    <section id="gallery" class="bg-white scroll-mt-24">
+      <div class="container py-20 md:py-28">
+        <div class="flex flex-wrap items-end justify-between gap-6">
+          <div data-reveal>
+            <span class="eyebrow">Gallery</span>
+            <h2 class="mt-4 text-3xl md:text-[44px] font-extrabold text-navy-900 tracking-tight leading-[1.1]">Moments we love</h2>
+          </div>
+          <div class="no-scrollbar flex gap-2 overflow-x-auto pb-1 -mx-4 px-4 sm:mx-0 sm:px-0 max-w-full" role="group" aria-label="Filter photos">
+            <button type="button" class="lf-filter shrink-0 inline-flex items-center gap-1.5 rounded-full border border-line bg-white px-4 py-2 text-sm font-semibold text-navy-900 transition hover:border-navy-900" data-filter="all" aria-pressed="true">All photos<span class="text-xs opacity-60">20</span></button>
+            <button type="button" class="lf-filter shrink-0 inline-flex items-center gap-1.5 rounded-full border border-line bg-white px-4 py-2 text-sm font-semibold text-navy-900 transition hover:border-navy-900" data-filter="celebrations" aria-pressed="false">Celebrations<span class="text-xs opacity-60">8</span></button>
+            <button type="button" class="lf-filter shrink-0 inline-flex items-center gap-1.5 rounded-full border border-line bg-white px-4 py-2 text-sm font-semibold text-navy-900 transition hover:border-navy-900" data-filter="outings" aria-pressed="false">Outings<span class="text-xs opacity-60">5</span></button>
+            <button type="button" class="lf-filter shrink-0 inline-flex items-center gap-1.5 rounded-full border border-line bg-white px-4 py-2 text-sm font-semibold text-navy-900 transition hover:border-navy-900" data-filter="recognition" aria-pressed="false">Recognition<span class="text-xs opacity-60">3</span></button>
+            <button type="button" class="lf-filter shrink-0 inline-flex items-center gap-1.5 rounded-full border border-line bg-white px-4 py-2 text-sm font-semibold text-navy-900 transition hover:border-navy-900" data-filter="office" aria-pressed="false">Office life<span class="text-xs opacity-60">4</span></button>
+          </div>
+        </div>
+        <div id="lf-grid" class="mt-10 columns-1 sm:columns-2 lg:columns-3 gap-4">
+          <figure class="lf-item mb-4 break-inside-avoid" data-cat="celebrations">
+            <button type="button" class="lf-photo group relative block w-full rounded-[1.5rem] overflow-hidden text-left" data-full="img/life/festive-2.jpg" data-caption="Festive day at the Qpaix office">
+              <img src="img/life/festive-2.jpg" alt="Festive day at the Qpaix office" class="w-full h-auto" loading="lazy">
+              <span class="absolute inset-0 bg-gradient-to-t from-navy-950/80 via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-visible:opacity-100"></span>
+              <figcaption class="absolute left-4 right-4 bottom-4 text-sm font-semibold text-white opacity-0 translate-y-2 transition duration-300 group-hover:opacity-100 group-hover:translate-y-0 group-focus-visible:opacity-100">Festive day at the Qpaix office</figcaption>
+            </button>
+          </figure>
+          <figure class="lf-item mb-4 break-inside-avoid" data-cat="outings">
+            <button type="button" class="lf-photo group relative block w-full rounded-[1.5rem] overflow-hidden text-left" data-full="img/life/lonavala.jpg" data-caption="Team trip to Lonavala">
+              <img src="img/life/lonavala.jpg" alt="Team trip to Lonavala" class="w-full h-auto" loading="lazy">
+              <span class="absolute inset-0 bg-gradient-to-t from-navy-950/80 via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-visible:opacity-100"></span>
+              <figcaption class="absolute left-4 right-4 bottom-4 text-sm font-semibold text-white opacity-0 translate-y-2 transition duration-300 group-hover:opacity-100 group-hover:translate-y-0 group-focus-visible:opacity-100">Team trip to Lonavala</figcaption>
+            </button>
+          </figure>
+          <figure class="lf-item mb-4 break-inside-avoid" data-cat="celebrations">
+            <button type="button" class="lf-photo group relative block w-full rounded-[1.5rem] overflow-hidden text-left" data-full="img/life/holi-1.jpg" data-caption="Holi colours at the office">
+              <img src="img/life/holi-1.jpg" alt="Holi colours at the office" class="w-full h-auto" loading="lazy">
+              <span class="absolute inset-0 bg-gradient-to-t from-navy-950/80 via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-visible:opacity-100"></span>
+              <figcaption class="absolute left-4 right-4 bottom-4 text-sm font-semibold text-white opacity-0 translate-y-2 transition duration-300 group-hover:opacity-100 group-hover:translate-y-0 group-focus-visible:opacity-100">Holi colours at the office</figcaption>
+            </button>
+          </figure>
+          <figure class="lf-item mb-4 break-inside-avoid" data-cat="celebrations">
+            <button type="button" class="lf-photo group relative block w-full rounded-[1.5rem] overflow-hidden text-left" data-full="img/life/christmas-3.jpg" data-caption="Christmas celebration">
+              <img src="img/life/christmas-3.jpg" alt="Christmas celebration" class="w-full h-auto" loading="lazy">
+              <span class="absolute inset-0 bg-gradient-to-t from-navy-950/80 via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-visible:opacity-100"></span>
+              <figcaption class="absolute left-4 right-4 bottom-4 text-sm font-semibold text-white opacity-0 translate-y-2 transition duration-300 group-hover:opacity-100 group-hover:translate-y-0 group-focus-visible:opacity-100">Christmas celebration</figcaption>
+            </button>
+          </figure>
+          <figure class="lf-item mb-4 break-inside-avoid" data-cat="recognition">
+            <button type="button" class="lf-photo group relative block w-full rounded-[1.5rem] overflow-hidden text-left" data-full="img/life/award-2.jpg" data-caption="Star performer award">
+              <img src="img/life/award-2.jpg" alt="Star performer award" class="w-full h-auto" loading="lazy">
+              <span class="absolute inset-0 bg-gradient-to-t from-navy-950/80 via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-visible:opacity-100"></span>
+              <figcaption class="absolute left-4 right-4 bottom-4 text-sm font-semibold text-white opacity-0 translate-y-2 transition duration-300 group-hover:opacity-100 group-hover:translate-y-0 group-focus-visible:opacity-100">Star performer award</figcaption>
+            </button>
+          </figure>
+          <figure class="lf-item mb-4 break-inside-avoid" data-cat="outings">
+            <button type="button" class="lf-photo group relative block w-full rounded-[1.5rem] overflow-hidden text-left" data-full="img/life/mahabaleshwar.jpg" data-caption="Weekend at Mahabaleshwar">
+              <img src="img/life/mahabaleshwar.jpg" alt="Weekend at Mahabaleshwar" class="w-full h-auto" loading="lazy">
+              <span class="absolute inset-0 bg-gradient-to-t from-navy-950/80 via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-visible:opacity-100"></span>
+              <figcaption class="absolute left-4 right-4 bottom-4 text-sm font-semibold text-white opacity-0 translate-y-2 transition duration-300 group-hover:opacity-100 group-hover:translate-y-0 group-focus-visible:opacity-100">Weekend at Mahabaleshwar</figcaption>
+            </button>
+          </figure>
+          <figure class="lf-item mb-4 break-inside-avoid" data-cat="office">
+            <button type="button" class="lf-photo group relative block w-full rounded-[1.5rem] overflow-hidden text-left" data-full="img/life/team-lunch.jpg" data-caption="Team lunch">
+              <img src="img/life/team-lunch.jpg" alt="Team lunch" class="w-full h-auto" loading="lazy">
+              <span class="absolute inset-0 bg-gradient-to-t from-navy-950/80 via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-visible:opacity-100"></span>
+              <figcaption class="absolute left-4 right-4 bottom-4 text-sm font-semibold text-white opacity-0 translate-y-2 transition duration-300 group-hover:opacity-100 group-hover:translate-y-0 group-focus-visible:opacity-100">Team lunch</figcaption>
+            </button>
+          </figure>
+          <figure class="lf-item mb-4 break-inside-avoid" data-cat="celebrations">
+            <button type="button" class="lf-photo group relative block w-full rounded-[1.5rem] overflow-hidden text-left" data-full="img/life/navratri.jpg" data-caption="Navratri night">
+              <img src="img/life/navratri.jpg" alt="Navratri night" class="w-full h-auto" loading="lazy">
+              <span class="absolute inset-0 bg-gradient-to-t from-navy-950/80 via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-visible:opacity-100"></span>
+              <figcaption class="absolute left-4 right-4 bottom-4 text-sm font-semibold text-white opacity-0 translate-y-2 transition duration-300 group-hover:opacity-100 group-hover:translate-y-0 group-focus-visible:opacity-100">Navratri night</figcaption>
+            </button>
+          </figure>
+          <figure class="lf-item mb-4 break-inside-avoid" data-cat="outings">
+            <button type="button" class="lf-photo group relative block w-full rounded-[1.5rem] overflow-hidden text-left" data-full="img/life/trek-2.jpg" data-caption="Trek to the top">
+              <img src="img/life/trek-2.jpg" alt="Trek to the top" class="w-full h-auto" loading="lazy">
+              <span class="absolute inset-0 bg-gradient-to-t from-navy-950/80 via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-visible:opacity-100"></span>
+              <figcaption class="absolute left-4 right-4 bottom-4 text-sm font-semibold text-white opacity-0 translate-y-2 transition duration-300 group-hover:opacity-100 group-hover:translate-y-0 group-focus-visible:opacity-100">Trek to the top</figcaption>
+            </button>
+          </figure>
+          <figure class="lf-item mb-4 break-inside-avoid" data-cat="celebrations">
+            <button type="button" class="lf-photo group relative block w-full rounded-[1.5rem] overflow-hidden text-left" data-full="img/life/holi-2.jpg" data-caption="Holi with the team">
+              <img src="img/life/holi-2.jpg" alt="Holi with the team" class="w-full h-auto" loading="lazy">
+              <span class="absolute inset-0 bg-gradient-to-t from-navy-950/80 via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-visible:opacity-100"></span>
+              <figcaption class="absolute left-4 right-4 bottom-4 text-sm font-semibold text-white opacity-0 translate-y-2 transition duration-300 group-hover:opacity-100 group-hover:translate-y-0 group-focus-visible:opacity-100">Holi with the team</figcaption>
+            </button>
+          </figure>
+          <figure class="lf-item mb-4 break-inside-avoid" data-cat="recognition">
+            <button type="button" class="lf-photo group relative block w-full rounded-[1.5rem] overflow-hidden text-left" data-full="img/life/award-4.jpg" data-caption="Recognising great work">
+              <img src="img/life/award-4.jpg" alt="Recognising great work" class="w-full h-auto" loading="lazy">
+              <span class="absolute inset-0 bg-gradient-to-t from-navy-950/80 via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-visible:opacity-100"></span>
+              <figcaption class="absolute left-4 right-4 bottom-4 text-sm font-semibold text-white opacity-0 translate-y-2 transition duration-300 group-hover:opacity-100 group-hover:translate-y-0 group-focus-visible:opacity-100">Recognising great work</figcaption>
+            </button>
+          </figure>
+          <figure class="lf-item mb-4 break-inside-avoid" data-cat="office">
+            <button type="button" class="lf-photo group relative block w-full rounded-[1.5rem] overflow-hidden text-left" data-full="img/life/office-decor.jpg" data-caption="Office dressed up for Diwali">
+              <img src="img/life/office-decor.jpg" alt="Office dressed up for Diwali" class="w-full h-auto" loading="lazy">
+              <span class="absolute inset-0 bg-gradient-to-t from-navy-950/80 via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-visible:opacity-100"></span>
+              <figcaption class="absolute left-4 right-4 bottom-4 text-sm font-semibold text-white opacity-0 translate-y-2 transition duration-300 group-hover:opacity-100 group-hover:translate-y-0 group-focus-visible:opacity-100">Office dressed up for Diwali</figcaption>
+            </button>
+          </figure>
+          <figure class="lf-item mb-4 break-inside-avoid" data-cat="celebrations">
+            <button type="button" class="lf-photo group relative block w-full rounded-[1.5rem] overflow-hidden text-left" data-full="img/life/christmas-2.jpg" data-caption="Secret Santa and games">
+              <img src="img/life/christmas-2.jpg" alt="Secret Santa and games" class="w-full h-auto" loading="lazy">
+              <span class="absolute inset-0 bg-gradient-to-t from-navy-950/80 via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-visible:opacity-100"></span>
+              <figcaption class="absolute left-4 right-4 bottom-4 text-sm font-semibold text-white opacity-0 translate-y-2 transition duration-300 group-hover:opacity-100 group-hover:translate-y-0 group-focus-visible:opacity-100">Secret Santa and games</figcaption>
+            </button>
+          </figure>
+          <figure class="lf-item mb-4 break-inside-avoid" data-cat="outings">
+            <button type="button" class="lf-photo group relative block w-full rounded-[1.5rem] overflow-hidden text-left" data-full="img/life/della-adventure.jpg" data-caption="Della Adventure Park, Lonavala">
+              <img src="img/life/della-adventure.jpg" alt="Della Adventure Park, Lonavala" class="w-full h-auto" loading="lazy">
+              <span class="absolute inset-0 bg-gradient-to-t from-navy-950/80 via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-visible:opacity-100"></span>
+              <figcaption class="absolute left-4 right-4 bottom-4 text-sm font-semibold text-white opacity-0 translate-y-2 transition duration-300 group-hover:opacity-100 group-hover:translate-y-0 group-focus-visible:opacity-100">Della Adventure Park, Lonavala</figcaption>
+            </button>
+          </figure>
+          <figure class="lf-item mb-4 break-inside-avoid" data-cat="office">
+            <button type="button" class="lf-photo group relative block w-full rounded-[1.5rem] overflow-hidden text-left" data-full="img/life/independence-day.jpg" data-caption="Independence Day at Qpaix">
+              <img src="img/life/independence-day.jpg" alt="Independence Day at Qpaix" class="w-full h-auto" loading="lazy">
+              <span class="absolute inset-0 bg-gradient-to-t from-navy-950/80 via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-visible:opacity-100"></span>
+              <figcaption class="absolute left-4 right-4 bottom-4 text-sm font-semibold text-white opacity-0 translate-y-2 transition duration-300 group-hover:opacity-100 group-hover:translate-y-0 group-focus-visible:opacity-100">Independence Day at Qpaix</figcaption>
+            </button>
+          </figure>
+          <figure class="lf-item mb-4 break-inside-avoid" data-cat="celebrations">
+            <button type="button" class="lf-photo group relative block w-full rounded-[1.5rem] overflow-hidden text-left" data-full="img/life/festive-1.jpg" data-caption="Festive dress day">
+              <img src="img/life/festive-1.jpg" alt="Festive dress day" class="w-full h-auto" loading="lazy">
+              <span class="absolute inset-0 bg-gradient-to-t from-navy-950/80 via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-visible:opacity-100"></span>
+              <figcaption class="absolute left-4 right-4 bottom-4 text-sm font-semibold text-white opacity-0 translate-y-2 transition duration-300 group-hover:opacity-100 group-hover:translate-y-0 group-focus-visible:opacity-100">Festive dress day</figcaption>
+            </button>
+          </figure>
+          <figure class="lf-item mb-4 break-inside-avoid" data-cat="recognition">
+            <button type="button" class="lf-photo group relative block w-full rounded-[1.5rem] overflow-hidden text-left" data-full="img/life/award-1.jpg" data-caption="Monthly award">
+              <img src="img/life/award-1.jpg" alt="Monthly award" class="w-full h-auto" loading="lazy">
+              <span class="absolute inset-0 bg-gradient-to-t from-navy-950/80 via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-visible:opacity-100"></span>
+              <figcaption class="absolute left-4 right-4 bottom-4 text-sm font-semibold text-white opacity-0 translate-y-2 transition duration-300 group-hover:opacity-100 group-hover:translate-y-0 group-focus-visible:opacity-100">Monthly award</figcaption>
+            </button>
+          </figure>
+          <figure class="lf-item mb-4 break-inside-avoid" data-cat="outings">
+            <button type="button" class="lf-photo group relative block w-full rounded-[1.5rem] overflow-hidden text-left" data-full="img/life/box-cricket.jpg" data-caption="Fun Friday box cricket">
+              <img src="img/life/box-cricket.jpg" alt="Fun Friday box cricket" class="w-full h-auto" loading="lazy">
+              <span class="absolute inset-0 bg-gradient-to-t from-navy-950/80 via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-visible:opacity-100"></span>
+              <figcaption class="absolute left-4 right-4 bottom-4 text-sm font-semibold text-white opacity-0 translate-y-2 transition duration-300 group-hover:opacity-100 group-hover:translate-y-0 group-focus-visible:opacity-100">Fun Friday box cricket</figcaption>
+            </button>
+          </figure>
+          <figure class="lf-item mb-4 break-inside-avoid" data-cat="celebrations">
+            <button type="button" class="lf-photo group relative block w-full rounded-[1.5rem] overflow-hidden text-left" data-full="img/life/christmas-4.jpg" data-caption="Christmas selfie">
+              <img src="img/life/christmas-4.jpg" alt="Christmas selfie" class="w-full h-auto" loading="lazy">
+              <span class="absolute inset-0 bg-gradient-to-t from-navy-950/80 via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-visible:opacity-100"></span>
+              <figcaption class="absolute left-4 right-4 bottom-4 text-sm font-semibold text-white opacity-0 translate-y-2 transition duration-300 group-hover:opacity-100 group-hover:translate-y-0 group-focus-visible:opacity-100">Christmas selfie</figcaption>
+            </button>
+          </figure>
+          <figure class="lf-item mb-4 break-inside-avoid" data-cat="office">
+            <button type="button" class="lf-photo group relative block w-full rounded-[1.5rem] overflow-hidden text-left" data-full="img/life/birthday-cake.jpg" data-caption="Birthday cake time">
+              <img src="img/life/birthday-cake.jpg" alt="Birthday cake time" class="w-full h-auto" loading="lazy">
+              <span class="absolute inset-0 bg-gradient-to-t from-navy-950/80 via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-visible:opacity-100"></span>
+              <figcaption class="absolute left-4 right-4 bottom-4 text-sm font-semibold text-white opacity-0 translate-y-2 transition duration-300 group-hover:opacity-100 group-hover:translate-y-0 group-focus-visible:opacity-100">Birthday cake time</figcaption>
+            </button>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 5. STORIES (admin: stories[] = photo, tag, title, text) ===================== -->
+    <section>
+      <div class="container py-20 md:py-28">
+        <div class="grid gap-6 lg:grid-cols-2 lg:items-end" data-reveal>
+          <div>
+            <span class="eyebrow">Stories</span>
+            <h2 class="mt-4 text-3xl md:text-[44px] font-extrabold text-navy-900 tracking-tight leading-[1.1]">Trips, games and festivals</h2>
+          </div>
+          <p class="text-lg text-muted lg:pb-2">A few of our favourite days outside the code editor.</p>
+        </div>
+        <div class="mt-14 grid gap-5 lg:grid-cols-2">
+          <!-- Big story -->
+          <article class="lf-photo group relative rounded-[2rem] overflow-hidden min-h-[420px] lg:row-span-3 text-white" data-reveal>
+            <img src="img/life/trek-1.jpg" alt="" class="absolute inset-0 w-full h-full object-cover" loading="lazy">
+            <div class="absolute inset-0 bg-gradient-to-t from-navy-950/95 via-navy-950/30 to-transparent"></div>
+            <div class="absolute inset-x-0 bottom-0 p-7 md:p-9">
+              <span class="badge bg-accent-500 text-navy-950">Outing</span>
+              <h3 class="mt-4 text-2xl md:text-3xl font-extrabold">Trekking adventures in the hills</h3>
+              <p class="mt-2 max-w-md text-navy-100">Green trails, tough climbs and great views. The team pushed each other all the way to the top.</p>
+            </div>
+          </article>
+          <article class="lf-photo card group flex gap-4 rounded-[1.75rem] p-2.5 items-center" data-reveal>
+            <div class="w-32 sm:w-40 shrink-0 aspect-square rounded-[1.25rem] overflow-hidden"><img src="img/life/della-adventure.jpg" alt="" class="w-full h-full object-cover" loading="lazy"></div>
+            <div class="py-2 pr-3 min-w-0">
+              <span class="badge">Outing</span>
+              <h3 class="mt-2 text-lg font-bold text-navy-900 leading-snug">Thrills at Della Adventure Park, Lonavala</h3>
+              <p class="mt-1 text-sm text-muted leading-relaxed line-clamp-3">High-speed rides, fun challenges and lots of laughs. A perfect mix of adrenaline and team fun.</p>
+            </div>
+          </article>
+          <article class="lf-photo card group flex gap-4 rounded-[1.75rem] p-2.5 items-center" data-reveal>
+            <div class="w-32 sm:w-40 shrink-0 aspect-square rounded-[1.25rem] overflow-hidden"><img src="img/life/box-cricket.jpg" alt="" class="w-full h-full object-cover" loading="lazy"></div>
+            <div class="py-2 pr-3 min-w-0">
+              <span class="badge">Fun Friday</span>
+              <h3 class="mt-2 text-lg font-bold text-navy-900 leading-snug">Box cricket bonanza</h3>
+              <p class="mt-1 text-sm text-muted leading-relaxed line-clamp-3">Our Fun Friday match brought out teamwork, sportsmanship and a lot of friendly competition.</p>
+            </div>
+          </article>
+          <article class="lf-photo card group flex gap-4 rounded-[1.75rem] p-2.5 items-center" data-reveal>
+            <div class="w-32 sm:w-40 shrink-0 aspect-square rounded-[1.25rem] overflow-hidden"><img src="img/life/christmas-1.jpg" alt="" class="w-full h-full object-cover" loading="lazy"></div>
+            <div class="py-2 pr-3 min-w-0">
+              <span class="badge">Festival</span>
+              <h3 class="mt-2 text-lg font-bold text-navy-900 leading-snug">Christmas at Qpaix</h3>
+              <p class="mt-1 text-sm text-muted leading-relaxed line-clamp-3">Red outfits, a decorated tree, Secret Santa gifts and games that filled the office with joy.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 6. RECOGNITION (admin: award photos) ===================== -->
+    <section class="px-3 sm:px-4">
+      <div class="relative overflow-hidden rounded-[2rem] md:rounded-[2.5rem] bg-navy-900 bg-grid text-white">
+        <div class="absolute -top-32 -right-24 w-[420px] h-[420px] rounded-full bg-accent-500/20 blur-3xl"></div>
+        <div class="container relative py-16 md:py-24 grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:items-center">
+          <div data-reveal>
+            <span class="eyebrow !text-accent-400">Recognition</span>
+            <h2 class="mt-4 text-3xl md:text-[44px] font-extrabold tracking-tight leading-[1.1]">Great work never goes unnoticed</h2>
+            <p class="mt-4 text-lg text-navy-100">Every month we award a certificate and a small gift to people who went the extra mile: solving a tough bug, helping a teammate or delighting a client.</p>
+            <ul class="mt-8 space-y-3">
+              <li class="flex items-center gap-3 font-medium"><span class="w-6 h-6 shrink-0 rounded-full bg-accent-500 text-navy-950 grid place-items-center"><svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Star performer of the month</li>
+              <li class="flex items-center gap-3 font-medium"><span class="w-6 h-6 shrink-0 rounded-full bg-accent-500 text-navy-950 grid place-items-center"><svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Best team player</li>
+              <li class="flex items-center gap-3 font-medium"><span class="w-6 h-6 shrink-0 rounded-full bg-accent-500 text-navy-950 grid place-items-center"><svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Client hero award</li>
+            </ul>
+          </div>
+          <div class="grid grid-cols-2 gap-3" data-reveal>
+            <div class="rounded-[1.5rem] overflow-hidden aspect-[4/3] "><img src="img/life/award-1.jpg" alt="Qpaix team member receiving an award" class="w-full h-full object-cover" loading="lazy"></div>
+            <div class="rounded-[1.5rem] overflow-hidden aspect-[4/3] translate-y-6"><img src="img/life/award-3.jpg" alt="Qpaix team member receiving an award" class="w-full h-full object-cover" loading="lazy"></div>
+            <div class="rounded-[1.5rem] overflow-hidden aspect-[4/3] "><img src="img/life/award-5.jpg" alt="Qpaix team member receiving an award" class="w-full h-full object-cover" loading="lazy"></div>
+            <div class="rounded-[1.5rem] overflow-hidden aspect-[4/3] translate-y-6"><img src="img/life/award-6.jpg" alt="Qpaix team member receiving an award" class="w-full h-full object-cover" loading="lazy"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 7. A DAY AT QPAIX ===================== -->
+    <section>
+      <div class="container py-20 md:py-28 grid gap-12 lg:grid-cols-[0.8fr_1.2fr]">
+        <div class="lg:sticky lg:top-28 self-start" data-reveal>
+          <span class="eyebrow">A day at Qpaix</span>
+          <h2 class="mt-4 text-3xl md:text-[44px] font-extrabold text-navy-900 tracking-tight leading-[1.1]">What a normal day looks like</h2>
+          <p class="mt-4 text-lg text-muted">Planned work, focused time and home on time. Monday to Saturday, 10:00 AM to 7:00 PM.</p>
+          <div class="mt-8 rounded-[1.75rem] overflow-hidden aspect-[4/3]"><img src="img/life/team-lunch.jpg" alt="Qpaix team having lunch together" class="w-full h-full object-cover" loading="lazy"></div>
+        </div>
+        <ol class="relative space-y-4 before:absolute before:left-[2.6rem] before:top-6 before:bottom-6 before:w-px before:bg-line">
+          <li class="relative card rounded-[1.5rem] p-5 md:p-6 flex items-start gap-5" data-reveal>
+            <span class="relative z-10 w-12 h-12 shrink-0 rounded-full bg-accent-500 text-navy-950 grid place-items-center"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span>
+            <div>
+              <span class="font-heading text-sm font-bold text-accent-600">10:00</span>
+              <h3 class="mt-0.5 text-lg font-bold text-navy-900">Good morning</h3>
+              <p class="mt-1 text-muted">Tea, quick hellos and a look at the day.</p>
+            </div>
+          </li>
+          <li class="relative card rounded-[1.5rem] p-5 md:p-6 flex items-start gap-5" data-reveal>
+            <span class="relative z-10 w-12 h-12 shrink-0 rounded-full bg-navy-900 text-white grid place-items-center"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
+            <div>
+              <span class="font-heading text-sm font-bold text-accent-600">10:15</span>
+              <h3 class="mt-0.5 text-lg font-bold text-navy-900">Daily stand-up</h3>
+              <p class="mt-1 text-muted">15 minutes: what we did, what we will do, any blockers.</p>
+            </div>
+          </li>
+          <li class="relative card rounded-[1.5rem] p-5 md:p-6 flex items-start gap-5" data-reveal>
+            <span class="relative z-10 w-12 h-12 shrink-0 rounded-full bg-navy-900 text-white grid place-items-center"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></svg></span>
+            <div>
+              <span class="font-heading text-sm font-bold text-accent-600">10:30</span>
+              <h3 class="mt-0.5 text-lg font-bold text-navy-900">Focus time</h3>
+              <p class="mt-1 text-muted">Deep work on code, designs and tests.</p>
+            </div>
+          </li>
+          <li class="relative card rounded-[1.5rem] p-5 md:p-6 flex items-start gap-5" data-reveal>
+            <span class="relative z-10 w-12 h-12 shrink-0 rounded-full bg-navy-900 text-white grid place-items-center"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/><path d="M3.2 12h4.3l1.5-3 3 6 1.5-3h7.3"/></svg></span>
+            <div>
+              <span class="font-heading text-sm font-bold text-accent-600">13:30</span>
+              <h3 class="mt-0.5 text-lg font-bold text-navy-900">Lunch together</h3>
+              <p class="mt-1 text-muted">Home food, shared tables and lots of talk.</p>
+            </div>
+          </li>
+          <li class="relative card rounded-[1.5rem] p-5 md:p-6 flex items-start gap-5" data-reveal>
+            <span class="relative z-10 w-12 h-12 shrink-0 rounded-full bg-navy-900 text-white grid place-items-center"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></span>
+            <div>
+              <span class="font-heading text-sm font-bold text-accent-600">15:30</span>
+              <h3 class="mt-0.5 text-lg font-bold text-navy-900">Reviews and demos</h3>
+              <p class="mt-1 text-muted">Code reviews and client demos.</p>
+            </div>
+          </li>
+          <li class="relative card rounded-[1.5rem] p-5 md:p-6 flex items-start gap-5" data-reveal>
+            <span class="relative z-10 w-12 h-12 shrink-0 rounded-full bg-navy-900 text-white grid place-items-center"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <div>
+              <span class="font-heading text-sm font-bold text-accent-600">18:45</span>
+              <h3 class="mt-0.5 text-lg font-bold text-navy-900">Wrap up</h3>
+              <p class="mt-1 text-muted">Update tasks, plan tomorrow and head home on time.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== 8. TEAM VOICES (admin: quotes[] = name, role, quote, photo) ===================== -->
+    <section class="bg-white">
+      <div class="container py-20 md:py-28">
+        <div class="max-w-2xl" data-reveal>
+          <span class="eyebrow">Team voices</span>
+          <h2 class="mt-4 text-3xl md:text-[44px] font-extrabold text-navy-900 tracking-tight leading-[1.1]">Hear it from the team</h2>
+        </div>
+        <div class="mt-12 grid gap-5 lg:grid-cols-3">
+          <figure class="rounded-[1.75rem] bg-canvas border border-line text-navy-900 p-7 flex flex-col" data-reveal>
+            <svg class="w-9 h-9 text-accent-500" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.5 6C6.5 6 4 8.5 4 11.5V18h6v-6H7c0-1.7 1.3-3 3-3V6h-.5zm10 0C16.5 6 14 8.5 14 11.5V18h6v-6h-3c0-1.7 1.3-3 3-3V6h-.5z"/></svg>
+            <blockquote class="mt-4 text-lg leading-relaxed font-medium">“I joined as a designer and now lead a team. Here, if you show ownership, you get real responsibility quickly.”</blockquote>
+            <figcaption class="mt-auto pt-6 flex items-center gap-3">
+              <span class="w-11 h-11 rounded-full bg-navy-900 text-white grid place-items-center font-heading font-extrabold text-sm">SA</span>
+              <span><span class="block font-bold">Savan Aghera</span><span class="block text-sm text-muted">Web Designer, Team Lead</span></span>
+            </figcaption>
+          </figure>
+          <figure class="rounded-[1.75rem] bg-accent-500 text-navy-950 p-7 flex flex-col" data-reveal>
+            <svg class="w-9 h-9 text-navy-950/30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.5 6C6.5 6 4 8.5 4 11.5V18h6v-6H7c0-1.7 1.3-3 3-3V6h-.5zm10 0C16.5 6 14 8.5 14 11.5V18h6v-6h-3c0-1.7 1.3-3 3-3V6h-.5z"/></svg>
+            <blockquote class="mt-4 text-lg leading-relaxed font-medium">“Every week I learn something new. The team shares knowledge openly, and seniors always make time to help.”</blockquote>
+            <figcaption class="mt-auto pt-6 flex items-center gap-3">
+              <span class="w-11 h-11 rounded-full bg-navy-950 text-accent-400 grid place-items-center font-heading font-extrabold text-sm">SB</span>
+              <span><span class="block font-bold">Sahil Bhavsar</span><span class="block text-sm text-navy-900/70">AI Developer</span></span>
+            </figcaption>
+          </figure>
+          <figure class="rounded-[1.75rem] bg-canvas border border-line text-navy-900 p-7 flex flex-col" data-reveal>
+            <svg class="w-9 h-9 text-accent-500" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.5 6C6.5 6 4 8.5 4 11.5V18h6v-6H7c0-1.7 1.3-3 3-3V6h-.5zm10 0C16.5 6 14 8.5 14 11.5V18h6v-6h-3c0-1.7 1.3-3 3-3V6h-.5z"/></svg>
+            <blockquote class="mt-4 text-lg leading-relaxed font-medium">“Quality is everyone’s job here. My suggestions are heard, and the celebrations make every month special.”</blockquote>
+            <figcaption class="mt-auto pt-6 flex items-center gap-3">
+              <span class="w-11 h-11 rounded-full bg-navy-900 text-white grid place-items-center font-heading font-extrabold text-sm">AC</span>
+              <span><span class="block font-bold">Avinash Chauhan</span><span class="block text-sm text-muted">QA Engineer</span></span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 9. PERKS + JOIN US ===================== -->
+    <section>
+      <div class="container py-20 md:py-28">
+        <div class="relative overflow-hidden rounded-[2rem] bg-navy-900 bg-grid text-white p-7 md:p-12 grid gap-10 lg:grid-cols-[1fr_1fr] lg:items-center" data-reveal>
+          <div class="absolute -top-24 -right-16 w-80 h-80 rounded-full bg-accent-500/20 blur-3xl"></div>
+          <div class="relative">
+            <span class="eyebrow !text-accent-400">Join us</span>
+            <h2 class="mt-4 text-3xl md:text-[44px] font-extrabold tracking-tight leading-[1.1]">Want to be part of this?</h2>
+            <p class="mt-4 text-lg text-navy-100">We are always looking for curious people who love to build. See our open roles or send us your resume.</p>
+            <div class="mt-8 flex flex-wrap gap-3">
+              <a href="careers.html#openings" class="btn btn-accent btn-pill pl-6 pr-1.5 py-1.5 group">
+                See open roles
+                <span class="w-9 h-9 rounded-full bg-navy-950 text-accent-400 grid place-items-center transition-transform duration-500 group-hover:rotate-[-45deg]"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+              </a>
+              <a href="about.html#team" class="btn btn-outline-light btn-pill">Meet the team</a>
+            </div>
+          </div>
+          <ul class="relative grid grid-cols-2 gap-3">
+            <li class="flex items-center gap-3 rounded-[1.25rem] border border-white/10 bg-white/[0.06] p-4"><span class="w-10 h-10 shrink-0 rounded-xl bg-accent-500 text-navy-950 grid place-items-center"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.59 2.59A2 2 0 0 0 11.17 2H4a2 2 0 0 0-2 2v7.17a2 2 0 0 0 .59 1.42l8.82 8.82a2 2 0 0 0 2.82 0l7.18-7.18a2 2 0 0 0 0-2.82z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></span><span class="font-semibold text-sm leading-snug">Health insurance</span></li>
+            <li class="flex items-center gap-3 rounded-[1.25rem] border border-white/10 bg-white/[0.06] p-4"><span class="w-10 h-10 shrink-0 rounded-xl bg-accent-500 text-navy-950 grid place-items-center"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span><span class="font-semibold text-sm leading-snug">Fixed working hours</span></li>
+            <li class="flex items-center gap-3 rounded-[1.25rem] border border-white/10 bg-white/[0.06] p-4"><span class="w-10 h-10 shrink-0 rounded-xl bg-accent-500 text-navy-950 grid place-items-center"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></span><span class="font-semibold text-sm leading-snug">Learning budget</span></li>
+            <li class="flex items-center gap-3 rounded-[1.25rem] border border-white/10 bg-white/[0.06] p-4"><span class="w-10 h-10 shrink-0 rounded-xl bg-accent-500 text-navy-950 grid place-items-center"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.5 8.5-5-5L2 17"/><path d="M16 7h6v6"/></svg></span><span class="font-semibold text-sm leading-snug">Yearly appraisals</span></li>
+            <li class="flex items-center gap-3 rounded-[1.25rem] border border-white/10 bg-white/[0.06] p-4"><span class="w-10 h-10 shrink-0 rounded-xl bg-accent-500 text-navy-950 grid place-items-center"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/><path d="M3.2 12h4.3l1.5-3 3 6 1.5-3h7.3"/></svg></span><span class="font-semibold text-sm leading-snug">Festivals and trips</span></li>
+            <li class="flex items-center gap-3 rounded-[1.25rem] border border-white/10 bg-white/[0.06] p-4"><span class="w-10 h-10 shrink-0 rounded-xl bg-accent-500 text-navy-950 grid place-items-center"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><span class="font-semibold text-sm leading-snug">Friendly, senior team</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Lightbox for gallery photos -->
+  <div id="lightbox" class="fixed inset-0 z-[90] items-center justify-center p-4 md:p-10" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+    <button type="button" class="absolute top-4 right-4 w-12 h-12 rounded-full bg-white text-navy-900 grid place-items-center" data-lb-close aria-label="Close"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+    <button type="button" class="absolute left-3 md:left-6 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full bg-white/15 text-white grid place-items-center hover:bg-white hover:text-navy-900 transition rotate-180" data-lb-prev aria-label="Previous photo"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    <button type="button" class="absolute right-3 md:right-6 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full bg-white/15 text-white grid place-items-center hover:bg-white hover:text-navy-900 transition" data-lb-next aria-label="Next photo"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    <figure class="max-w-5xl w-full text-center">
+      <img src="" alt="" class="mx-auto max-h-[78vh] w-auto rounded-[1.5rem] shadow-lift" data-lb-img>
+      <figcaption class="mt-4 text-white font-semibold" data-lb-cap></figcaption>
+    </figure>
+  </div>
+
+  <div id="site-footer"></div>
+
+  <script src="js/components.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/team.js"></script>
+</body>
+</html>
