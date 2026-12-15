@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Analytics | Qpaix – Ahmedabad</title>
+  <meta name="description" content="Live dashboards and reports that bring sales, stock and finance data into one clear view. We connect your Tally, ERP, Excel and app data into live dashboards, so you make decisions on today’s numbers, not last month’s.">
+  <link rel="icon" type="image/png" href="../img/Qpaix-logo.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://images.unsplash.com">
+
+  <script>document.documentElement.classList.add('js-reveal');</script>
+  <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+  <script src="../js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    /* Service image cards: photo zooms a little on hover */
+    .svc-card .svc-img { transition: transform .8s cubic-bezier(.4,0,.2,1); }
+    .svc-card:hover .svc-img { transform: scale(1.05); }
+    /* Process: dashed line between the step numbers (desktop) */
+    @media (min-width: 1024px) {
+      .step-line::before { content: ""; position: absolute; top: 1.375rem; left: 3.5rem; right: -1.25rem; border-top: 2px dashed rgba(255,255,255,.18); }
+      .step-line:last-child::before { display: none; }
+      /* Light step cards: small dashed connector to the next card */
+      .step-card:not(:last-child)::after { content: ""; position: absolute; top: 3.25rem; right: -0.95rem; width: .75rem; border-top: 2px dashed #ADC7D9; }
+    }
+  </style>
+</head>
+<!-- SERVICE DETAILS (Version 2 design). admin fields: see "Services" in docs/cms-fields.md -->
+<body data-page="services" data-header="pill" class="bg-canvas">
+
+  <div id="site-header"></div>
+
+  <main id="main">
+
+    <!-- ===================== 1. HERO (admin: title, hero_title, intro, hero_image, stats) ===================== -->
+    <section>
+      <div class="relative overflow-hidden bg-navy-950 text-white min-h-[560px] md:min-h-[640px] flex items-end">
+        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1920&q=75&auto=format&fit=crop" alt="" class="absolute inset-0 w-full h-full object-cover" fetchpriority="high">
+        <div class="absolute inset-0 bg-gradient-to-t from-navy-950 via-navy-950/80 to-navy-950/30"></div>
+        <div class="absolute inset-0 bg-gradient-to-r from-navy-950/80 to-transparent"></div>
+        <div class="container relative pt-36 pb-12 md:pb-16 w-full">
+          <nav aria-label="Breadcrumb" class="text-sm text-navy-100">
+          <ol class="flex flex-wrap items-center gap-2">
+            <li><a href="../index.html" class="hover:text-white">Home</a></li>
+            <li aria-hidden="true" class="text-accent-400">/</li>
+            <li><a href="../services.html" class="hover:text-white">Services</a></li>
+            <li aria-hidden="true" class="text-accent-400">/</li>
+            <li aria-current="page" class="text-white font-medium">Data Analytics</li>
+          </ol>
+        </nav>
+          <div class="mt-6 grid gap-10 lg:grid-cols-[1.4fr_1fr] lg:items-end">
+            <div>
+              <span class="inline-flex items-center gap-2.5 rounded-full border border-white/15 bg-white/10 backdrop-blur pl-1.5 pr-4 py-1.5 text-sm font-medium">
+                <span class="w-8 h-8 rounded-full bg-accent-500 text-navy-950 grid place-items-center"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 16v-4M12 16V8M17 16v-7"/></svg></span>Data Analytics
+              </span>
+              <h1 class="mt-5 text-4xl sm:text-5xl lg:text-[60px] font-extrabold tracking-tight leading-[1.05]">See your whole business <span class="text-gradient">on one screen</span></h1>
+              <p class="mt-5 max-w-2xl text-lg text-navy-100 leading-relaxed">We connect your Tally, ERP, Excel and app data into live dashboards, so you make decisions on today’s numbers, not last month’s.</p>
+              <div class="mt-8 flex flex-wrap gap-3">
+                <a href="../contact.html?service=Data%20Analytics#contact-form" class="btn btn-accent btn-pill pl-6 pr-1.5 py-1.5 group">
+                Get a free quote
+                <span class="w-9 h-9 rounded-full bg-navy-950 text-accent-400 grid place-items-center transition-transform duration-500 group-hover:rotate-[-45deg]"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+              </a>
+                <a href="#offers" class="btn btn-outline-light btn-pill">What we offer</a>
+              </div>
+            </div>
+            <ul class="grid grid-cols-3 gap-3">
+              <li class="rounded-[1.5rem] border border-white/10 bg-white/[0.07] backdrop-blur p-4 md:p-5"><span class="block font-heading text-2xl md:text-3xl font-extrabold">1</span><span class="mt-1 block text-xs md:text-sm text-navy-200 leading-snug">Single source of truth</span></li>
+              <li class="rounded-[1.5rem] border border-white/10 bg-white/[0.07] backdrop-blur p-4 md:p-5"><span class="block font-heading text-2xl md:text-3xl font-extrabold">Live</span><span class="mt-1 block text-xs md:text-sm text-navy-200 leading-snug">Auto-updated data</span></li>
+              <li class="rounded-[1.5rem] border border-white/10 bg-white/[0.07] backdrop-blur p-4 md:p-5"><span class="block font-heading text-2xl md:text-3xl font-extrabold">10+ hrs</span><span class="mt-1 block text-xs md:text-sm text-navy-200 leading-snug">Saved on reports weekly</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 2. OVERVIEW (admin: overview_title, overview_text, key_points, side_image) ===================== -->
+    <section class="bg-white">
+      <div class="container py-20 md:py-28 grid gap-12 lg:grid-cols-2 lg:items-center">
+        <div data-reveal>
+          <span class="eyebrow">Overview</span>
+          <h2 class="mt-4 text-3xl md:text-[44px] font-extrabold text-navy-900 tracking-tight leading-[1.1]">Stop waiting for month-end reports</h2>
+          <p class="mt-5 text-lg text-muted leading-relaxed">Data sits in Tally, Excel sheets, your ERP and your website. Pulling it together every month is slow and full of mistakes.</p>
+          <p class="mt-5 text-lg text-muted leading-relaxed">We clean and connect your data once, then build simple dashboards that update by themselves and work on your phone.</p>
+          <ul class="mt-8 grid gap-3 sm:grid-cols-2">
+            <li class="flex items-start gap-3 rounded-2xl bg-canvas border border-line p-4"><span class="w-6 h-6 shrink-0 rounded-full bg-accent-500 text-navy-950 grid place-items-center"><svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span class="font-medium text-navy-900 leading-snug">All data sources in one place</span></li>
+            <li class="flex items-start gap-3 rounded-2xl bg-canvas border border-line p-4"><span class="w-6 h-6 shrink-0 rounded-full bg-accent-500 text-navy-950 grid place-items-center"><svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span class="font-medium text-navy-900 leading-snug">Dashboards that update automatically</span></li>
+            <li class="flex items-start gap-3 rounded-2xl bg-canvas border border-line p-4"><span class="w-6 h-6 shrink-0 rounded-full bg-accent-500 text-navy-950 grid place-items-center"><svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span class="font-medium text-navy-900 leading-snug">Easy to read on mobile</span></li>
+            <li class="flex items-start gap-3 rounded-2xl bg-canvas border border-line p-4"><span class="w-6 h-6 shrink-0 rounded-full bg-accent-500 text-navy-950 grid place-items-center"><svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span class="font-medium text-navy-900 leading-snug">Alerts when numbers go off track</span></li>
+          </ul>
+        </div>
+        <div class="relative" data-reveal>
+          <div class="rounded-[2rem] overflow-hidden aspect-[4/5] sm:aspect-[5/4] lg:aspect-[4/5]">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1000&q=75&auto=format&fit=crop" alt="Data Analytics at Qpaix" class="w-full h-full object-cover" loading="lazy">
+          </div>
+          <div class="absolute -bottom-6 left-4 sm:left-6 right-4 sm:right-auto sm:max-w-xs rounded-[1.5rem] bg-navy-900 text-white p-5 shadow-lift flex items-center gap-4">
+            <span class="w-12 h-12 shrink-0 rounded-2xl bg-accent-500 text-navy-950 grid place-items-center"><svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 16v-4M12 16V8M17 16v-7"/></svg></span>
+            <span><span class="block font-heading text-2xl font-extrabold">1</span><span class="block text-sm text-navy-200">Single source of truth</span></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 3. WHAT WE OFFER (admin: offerings[] = icon, title, text) ===================== -->
+    <section id="offers" class="scroll-mt-24">
+      <div class="container py-20 md:py-28">
+        <div class="grid gap-6 lg:grid-cols-2 lg:items-end" data-reveal>
+          <div>
+            <span class="eyebrow">What we offer</span>
+            <h2 class="mt-4 text-3xl md:text-[44px] font-extrabold text-navy-900 tracking-tight leading-[1.1]">Everything you need, under one roof</h2>
+          </div>
+          <p class="text-lg text-muted lg:pb-2">Pick one service or combine them. Our team plans, builds and supports the full solution.</p>
+        </div>
+        <div class="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <div class="card card-hover group p-7 rounded-[1.75rem]" data-reveal>
+            <div class="flex items-start justify-between">
+              <span class="icon-fill w-14 h-14 rounded-2xl bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 14 16 10"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/></svg></span>
+              <span class="font-heading text-sm font-bold text-navy-200">01</span>
+            </div>
+            <h3 class="mt-6 text-xl font-bold text-navy-900">Business dashboards</h3>
+            <p class="mt-2 text-muted leading-relaxed">Sales, collections, stock and profit at a glance in Power BI or a custom web app.</p>
+          </div>
+          <div class="card card-hover group p-7 rounded-[1.75rem]" data-reveal>
+            <div class="flex items-start justify-between">
+              <span class="icon-fill w-14 h-14 rounded-2xl bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg></span>
+              <span class="font-heading text-sm font-bold text-navy-200">02</span>
+            </div>
+            <h3 class="mt-6 text-xl font-bold text-navy-900">Data warehouse</h3>
+            <p class="mt-2 text-muted leading-relaxed">One clean, central database that combines all your business systems.</p>
+          </div>
+          <div class="card card-hover group p-7 rounded-[1.75rem]" data-reveal>
+            <div class="flex items-start justify-between">
+              <span class="icon-fill w-14 h-14 rounded-2xl bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-15 6.7L3 16"/><path d="M3 12a9 9 0 0 1 15-6.7L21 8"/><path d="M3 21v-5h5M21 3v5h-5"/></svg></span>
+              <span class="font-heading text-sm font-bold text-navy-200">03</span>
+            </div>
+            <h3 class="mt-6 text-xl font-bold text-navy-900">Data cleanup &amp; sync</h3>
+            <p class="mt-2 text-muted leading-relaxed">Fix duplicate and messy data, and keep every system in sync automatically.</p>
+          </div>
+          <div class="card card-hover group p-7 rounded-[1.75rem]" data-reveal>
+            <div class="flex items-start justify-between">
+              <span class="icon-fill w-14 h-14 rounded-2xl bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg></span>
+              <span class="font-heading text-sm font-bold text-navy-200">04</span>
+            </div>
+            <h3 class="mt-6 text-xl font-bold text-navy-900">Automated reports</h3>
+            <p class="mt-2 text-muted leading-relaxed">Daily and weekly reports sent to email or WhatsApp without manual work.</p>
+          </div>
+          <div class="card card-hover group p-7 rounded-[1.75rem]" data-reveal>
+            <div class="flex items-start justify-between">
+              <span class="icon-fill w-14 h-14 rounded-2xl bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.5 8.5-5-5L2 17"/><path d="M16 7h6v6"/></svg></span>
+              <span class="font-heading text-sm font-bold text-navy-200">05</span>
+            </div>
+            <h3 class="mt-6 text-xl font-bold text-navy-900">Forecasting</h3>
+            <p class="mt-2 text-muted leading-relaxed">Spot trends and predict demand so you can buy and plan smarter.</p>
+          </div>
+          <div class="card card-hover group p-7 rounded-[1.75rem]" data-reveal>
+            <div class="flex items-start justify-between">
+              <span class="icon-fill w-14 h-14 rounded-2xl bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></span>
+              <span class="font-heading text-sm font-bold text-navy-200">06</span>
+            </div>
+            <h3 class="mt-6 text-xl font-bold text-navy-900">KPI alerts</h3>
+            <p class="mt-2 text-muted leading-relaxed">Get notified when sales drop, stock runs low or payments are overdue.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 4. WHY QPAIX + PROCESS (admin: benefits[], process[]) ===================== -->
+    <section class="px-3 sm:px-4">
+      <div class="relative overflow-hidden rounded-[2rem] md:rounded-[2.5rem] bg-navy-900 bg-grid text-white">
+        <div class="absolute -top-32 -right-24 w-[420px] h-[420px] rounded-full bg-accent-500/20 blur-3xl"></div>
+        <div class="absolute -bottom-40 -left-24 w-[380px] h-[380px] rounded-full bg-accent-500/10 blur-3xl"></div>
+        <div class="container relative py-16 md:py-24">
+          <div class="grid gap-12 lg:grid-cols-[0.9fr_1.1fr]">
+            <div data-reveal>
+              <span class="eyebrow !text-accent-400">Why Qpaix</span>
+              <h2 class="mt-4 text-3xl md:text-[44px] font-extrabold tracking-tight leading-[1.1]">Why businesses choose Qpaix</h2>
+              <p class="mt-4 text-lg text-navy-100">A small, senior team in Ahmedabad that treats your project like our own.</p>
+            </div>
+            <ul class="grid gap-4 sm:grid-cols-2">
+              <li class="rounded-[1.5rem] border border-white/10 bg-white/[0.05] p-6" data-reveal>
+                <span class="w-10 h-10 rounded-full bg-accent-500 text-navy-950 grid place-items-center"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
+                <h3 class="mt-4 text-lg font-bold">Decide faster</h3>
+                <p class="mt-1.5 text-sm text-navy-200 leading-relaxed">Know where you stand today, not after the books are closed.</p>
+              </li>
+              <li class="rounded-[1.5rem] border border-white/10 bg-white/[0.05] p-6" data-reveal>
+                <span class="w-10 h-10 rounded-full bg-accent-500 text-navy-950 grid place-items-center"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
+                <h3 class="mt-4 text-lg font-bold">One version of the truth</h3>
+                <p class="mt-1.5 text-sm text-navy-200 leading-relaxed">Every team sees the same numbers from the same source.</p>
+              </li>
+              <li class="rounded-[1.5rem] border border-white/10 bg-white/[0.05] p-6" data-reveal>
+                <span class="w-10 h-10 rounded-full bg-accent-500 text-navy-950 grid place-items-center"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
+                <h3 class="mt-4 text-lg font-bold">No more manual reports</h3>
+                <p class="mt-1.5 text-sm text-navy-200 leading-relaxed">Hours of copy-paste replaced by automatic updates.</p>
+              </li>
+              <li class="rounded-[1.5rem] border border-white/10 bg-white/[0.05] p-6" data-reveal>
+                <span class="w-10 h-10 rounded-full bg-accent-500 text-navy-950 grid place-items-center"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
+                <h3 class="mt-4 text-lg font-bold">Built for owners</h3>
+                <p class="mt-1.5 text-sm text-navy-200 leading-relaxed">Simple visuals that make sense even without a finance background.</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 4b. HOW WE WORK (admin: process[]) ===================== -->
+    <section>
+      <div class="container py-20 md:py-28">
+        <div class="grid gap-6 lg:grid-cols-2 lg:items-end" data-reveal>
+          <div>
+            <span class="eyebrow">How we work</span>
+            <h2 class="mt-4 text-3xl md:text-[44px] font-extrabold text-navy-900 tracking-tight leading-[1.1]">Four clear steps, no surprises</h2>
+          </div>
+          <p class="text-lg text-muted lg:pb-2">You always know what is happening, what comes next and what it costs.</p>
+        </div>
+        <ol class="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <li class="step-card card card-hover relative p-7 rounded-[1.75rem]" data-reveal>
+            <div class="flex items-center justify-between">
+              <span class="relative z-10 w-12 h-12 rounded-full bg-accent-500 text-navy-950 grid place-items-center font-heading text-lg font-extrabold">1</span>
+              <span class="font-heading text-sm font-bold text-navy-200">Step 01</span>
+            </div>
+            <h3 class="mt-6 text-xl font-bold text-navy-900">Audit your data</h3>
+            <p class="mt-2 text-muted leading-relaxed">We list every data source and what decisions you need to make.</p>
+          </li>
+          <li class="step-card card card-hover relative p-7 rounded-[1.75rem]" data-reveal>
+            <div class="flex items-center justify-between">
+              <span class="relative z-10 w-12 h-12 rounded-full bg-navy-900 text-white grid place-items-center font-heading text-lg font-extrabold">2</span>
+              <span class="font-heading text-sm font-bold text-navy-200">Step 02</span>
+            </div>
+            <h3 class="mt-6 text-xl font-bold text-navy-900">Connect &amp; clean</h3>
+            <p class="mt-2 text-muted leading-relaxed">Pull data into one place and fix errors once.</p>
+          </li>
+          <li class="step-card card card-hover relative p-7 rounded-[1.75rem]" data-reveal>
+            <div class="flex items-center justify-between">
+              <span class="relative z-10 w-12 h-12 rounded-full bg-navy-900 text-white grid place-items-center font-heading text-lg font-extrabold">3</span>
+              <span class="font-heading text-sm font-bold text-navy-200">Step 03</span>
+            </div>
+            <h3 class="mt-6 text-xl font-bold text-navy-900">Build dashboards</h3>
+            <p class="mt-2 text-muted leading-relaxed">Design clear, mobile-friendly dashboards with you.</p>
+          </li>
+          <li class="step-card card card-hover relative p-7 rounded-[1.75rem]" data-reveal>
+            <div class="flex items-center justify-between">
+              <span class="relative z-10 w-12 h-12 rounded-full bg-navy-900 text-white grid place-items-center font-heading text-lg font-extrabold">4</span>
+              <span class="font-heading text-sm font-bold text-navy-200">Step 04</span>
+            </div>
+            <h3 class="mt-6 text-xl font-bold text-navy-900">Train &amp; automate</h3>
+            <p class="mt-2 text-muted leading-relaxed">Set up auto-refresh, alerts and train your team.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== 5. TECHNOLOGIES (admin: technologies[]) ===================== -->
+    <section class="bg-dots">
+      <div class="container py-20 md:py-24 text-center">
+        <div data-reveal>
+          <span class="eyebrow justify-center">Technologies</span>
+          <h2 class="mt-4 text-3xl md:text-[40px] font-extrabold text-navy-900 tracking-tight leading-[1.1]">Tools we use for Data Analytics</h2>
+        </div>
+        <ul class="mt-10 flex flex-wrap justify-center gap-3 max-w-4xl mx-auto" data-reveal>
+          <li class="rounded-full bg-white border border-line px-5 py-2.5 text-sm md:text-base font-semibold text-navy-900 shadow-sm transition hover:border-accent-500 hover:text-accent-600">Power BI</li>
+          <li class="rounded-full bg-white border border-line px-5 py-2.5 text-sm md:text-base font-semibold text-navy-900 shadow-sm transition hover:border-accent-500 hover:text-accent-600">Tableau</li>
+          <li class="rounded-full bg-white border border-line px-5 py-2.5 text-sm md:text-base font-semibold text-navy-900 shadow-sm transition hover:border-accent-500 hover:text-accent-600">Looker Studio</li>
+          <li class="rounded-full bg-white border border-line px-5 py-2.5 text-sm md:text-base font-semibold text-navy-900 shadow-sm transition hover:border-accent-500 hover:text-accent-600">Python</li>
+          <li class="rounded-full bg-white border border-line px-5 py-2.5 text-sm md:text-base font-semibold text-navy-900 shadow-sm transition hover:border-accent-500 hover:text-accent-600">SQL Server</li>
+          <li class="rounded-full bg-white border border-line px-5 py-2.5 text-sm md:text-base font-semibold text-navy-900 shadow-sm transition hover:border-accent-500 hover:text-accent-600">PostgreSQL</li>
+          <li class="rounded-full bg-white border border-line px-5 py-2.5 text-sm md:text-base font-semibold text-navy-900 shadow-sm transition hover:border-accent-500 hover:text-accent-600">BigQuery</li>
+          <li class="rounded-full bg-white border border-line px-5 py-2.5 text-sm md:text-base font-semibold text-navy-900 shadow-sm transition hover:border-accent-500 hover:text-accent-600">Tally API</li>
+          <li class="rounded-full bg-white border border-line px-5 py-2.5 text-sm md:text-base font-semibold text-navy-900 shadow-sm transition hover:border-accent-500 hover:text-accent-600">Excel</li>
+          <li class="rounded-full bg-white border border-line px-5 py-2.5 text-sm md:text-base font-semibold text-navy-900 shadow-sm transition hover:border-accent-500 hover:text-accent-600">Airflow</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== 6. RELATED PROJECTS (admin: related_projects[] from Portfolio) ===================== -->
+    <section class="bg-white">
+      <div class="container py-20 md:py-28">
+        <div class="flex flex-wrap items-end justify-between gap-6" data-reveal>
+          <div class="max-w-2xl">
+            <span class="eyebrow">Our work</span>
+            <h2 class="mt-4 text-3xl md:text-[44px] font-extrabold text-navy-900 tracking-tight leading-[1.1]">Recent Data Analytics projects</h2>
+          </div>
+          <a href="../portfolio.html?service=data-analytics" class="btn btn-outline btn-pill">View all work</a>
+        </div>
+        <div class="mt-12 grid gap-5 md:grid-cols-2">
+          <a href="../portfolio/retail-sales-dashboard.html" class="svc-card group relative block rounded-[2rem] overflow-hidden aspect-[4/3] md:aspect-[16/11] text-white" data-reveal>
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1000&q=75&auto=format&fit=crop" alt="" class="svc-img absolute inset-0 w-full h-full object-cover" loading="lazy">
+            <div class="absolute inset-0 bg-gradient-to-t from-navy-950 via-navy-950/40 to-transparent"></div>
+            <span class="absolute top-5 left-5 badge bg-white/15 text-white backdrop-blur">Retail</span>
+            <span class="absolute top-4 right-4 w-11 h-11 rounded-full bg-white text-navy-900 grid place-items-center transition-transform duration-500 group-hover:rotate-[-45deg] group-hover:bg-accent-500"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            <div class="absolute inset-x-0 bottom-0 p-6 md:p-8">
+              <h3 class="text-xl md:text-2xl font-extrabold">Retail sales dashboard</h3>
+              <p class="mt-2 inline-flex items-center gap-2 text-sm text-navy-100"><svg class="w-4 h-4 text-accent-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.5 8.5-5-5L2 17"/><path d="M16 7h6v6"/></svg>Live sales across 18 stores on the owner’s phone</p>
+            </div>
+          </a>
+          <a href="../portfolio.html" class="svc-card group relative block rounded-[2rem] overflow-hidden aspect-[4/3] md:aspect-[16/11] text-white" data-reveal>
+            <img src="https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=1000&q=75&auto=format&fit=crop" alt="" class="svc-img absolute inset-0 w-full h-full object-cover" loading="lazy">
+            <div class="absolute inset-0 bg-gradient-to-t from-navy-950 via-navy-950/40 to-transparent"></div>
+            <span class="absolute top-5 left-5 badge bg-white/15 text-white backdrop-blur">Pharma</span>
+            <span class="absolute top-4 right-4 w-11 h-11 rounded-full bg-white text-navy-900 grid place-items-center transition-transform duration-500 group-hover:rotate-[-45deg] group-hover:bg-accent-500"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            <div class="absolute inset-x-0 bottom-0 p-6 md:p-8">
+              <h3 class="text-xl md:text-2xl font-extrabold">Pharma stock analytics</h3>
+              <p class="mt-2 inline-flex items-center gap-2 text-sm text-navy-100"><svg class="w-4 h-4 text-accent-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.5 8.5-5-5L2 17"/><path d="M16 7h6v6"/></svg>Expiry alerts cut stock write-offs by 30%</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 7. FAQ (admin: faqs[]) ===================== -->
+    <section class="bg-canvas">
+      <div class="container py-20 md:py-28 grid gap-12 lg:grid-cols-[0.8fr_1.2fr]">
+        <div class="lg:sticky lg:top-28 self-start" data-reveal>
+          <span class="eyebrow">FAQ</span>
+          <h2 class="mt-4 text-3xl md:text-[44px] font-extrabold text-navy-900 tracking-tight leading-[1.1]">Questions about Data Analytics</h2>
+          <p class="mt-4 text-lg text-muted">Still unsure? <a href="../contact.html?service=Data%20Analytics#contact-form" class="font-semibold text-navy-900 hover:text-accent-600">Ask our team</a>. We reply within one business day.</p>
+        </div>
+        <div class="space-y-3">
+          <details class="faq rounded-[1.5rem] bg-white border border-line" data-reveal>
+            <summary class="flex items-center justify-between gap-4 p-5 md:p-6 font-semibold text-navy-900">Can you connect to Tally?
+              <span class="faq-icon shrink-0 w-9 h-9 rounded-full bg-canvas grid place-items-center text-lg transition-transform">+</span></summary>
+            <p class="px-5 md:px-6 pb-6 -mt-1 text-muted leading-relaxed">Yes. We regularly connect Tally, Busy, Zoho and most ERPs, plus Excel and Google Sheets.</p>
+          </details>
+          <details class="faq rounded-[1.5rem] bg-white border border-line" data-reveal>
+            <summary class="flex items-center justify-between gap-4 p-5 md:p-6 font-semibold text-navy-900">Do I need to buy Power BI?
+              <span class="faq-icon shrink-0 w-9 h-9 rounded-full bg-canvas grid place-items-center text-lg transition-transform">+</span></summary>
+            <p class="px-5 md:px-6 pb-6 -mt-1 text-muted leading-relaxed">Not always. We can use free tools or build a custom web dashboard. We suggest the most cost-effective option for you.</p>
+          </details>
+          <details class="faq rounded-[1.5rem] bg-white border border-line" data-reveal>
+            <summary class="flex items-center justify-between gap-4 p-5 md:p-6 font-semibold text-navy-900">How long does a dashboard take?
+              <span class="faq-icon shrink-0 w-9 h-9 rounded-full bg-canvas grid place-items-center text-lg transition-transform">+</span></summary>
+            <p class="px-5 md:px-6 pb-6 -mt-1 text-muted leading-relaxed">A first dashboard usually takes 2–4 weeks, depending on how many data sources need to be connected.</p>
+          </details>
+          <details class="faq rounded-[1.5rem] bg-white border border-line" data-reveal>
+            <summary class="flex items-center justify-between gap-4 p-5 md:p-6 font-semibold text-navy-900">Is my financial data secure?
+              <span class="faq-icon shrink-0 w-9 h-9 rounded-full bg-canvas grid place-items-center text-lg transition-transform">+</span></summary>
+            <p class="px-5 md:px-6 pb-6 -mt-1 text-muted leading-relaxed">Yes. Access is role-based, data is encrypted, and only the people you choose can see sensitive numbers.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 8. OTHER SERVICES ===================== -->
+    <section class="bg-white">
+      <div class="container py-20 md:py-24">
+        <div class="flex flex-wrap items-end justify-between gap-6" data-reveal>
+          <div>
+            <span class="eyebrow">Explore more</span>
+            <h2 class="mt-4 text-3xl md:text-[40px] font-extrabold text-navy-900 tracking-tight leading-[1.1]">Other services</h2>
+          </div>
+          <a href="../services.html" class="btn btn-outline btn-pill">All services</a>
+        </div>
+        <div class="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <a href="software-development.html" class="card card-hover group flex items-center gap-4 rounded-[1.5rem] p-5 min-w-0" data-reveal>
+            <span class="icon-fill w-12 h-12 shrink-0 rounded-2xl bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></svg></span>
+            <span class="flex-1 min-w-0"><span class="block font-bold text-navy-900 group-hover:text-accent-600 transition-colors">Software Development</span><span class="block text-sm text-muted truncate">Web apps · Mobile apps · ERP &amp; CRM</span></span>
+            <span class="w-9 h-9 shrink-0 rounded-full border border-line grid place-items-center text-navy-900 transition group-hover:bg-navy-900 group-hover:text-white group-hover:border-navy-900"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+          <a href="enterprise-ai.html" class="card card-hover group flex items-center gap-4 rounded-[1.5rem] p-5 min-w-0" data-reveal>
+            <span class="icon-fill w-12 h-12 shrink-0 rounded-2xl bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8V4H8"/><rect x="4" y="8" width="16" height="12" rx="2"/><path d="M2 14h2M20 14h2M15 13v2M9 13v2"/></svg></span>
+            <span class="flex-1 min-w-0"><span class="block font-bold text-navy-900 group-hover:text-accent-600 transition-colors">Enterprise AI Solutions</span><span class="block text-sm text-muted truncate">AI chatbots · Document AI · Automation</span></span>
+            <span class="w-9 h-9 shrink-0 rounded-full border border-line grid place-items-center text-navy-900 transition group-hover:bg-navy-900 group-hover:text-white group-hover:border-navy-900"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+          <a href="cloud-services.html" class="card card-hover group flex items-center gap-4 rounded-[1.5rem] p-5 min-w-0" data-reveal>
+            <span class="icon-fill w-12 h-12 shrink-0 rounded-2xl bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg></span>
+            <span class="flex-1 min-w-0"><span class="block font-bold text-navy-900 group-hover:text-accent-600 transition-colors">Cloud Platform Services</span><span class="block text-sm text-muted truncate">Migration · DevOps · Cost control</span></span>
+            <span class="w-9 h-9 shrink-0 rounded-full border border-line grid place-items-center text-navy-900 transition group-hover:bg-navy-900 group-hover:text-white group-hover:border-navy-900"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+          <a href="iot-solutions.html" class="card card-hover group flex items-center gap-4 rounded-[1.5rem] p-5 min-w-0" data-reveal>
+            <span class="icon-fill w-12 h-12 shrink-0 rounded-2xl bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M10 2v3M14 2v3M10 19v3M14 19v3M2 10h3M2 14h3M19 10h3M19 14h3"/></svg></span>
+            <span class="flex-1 min-w-0"><span class="block font-bold text-navy-900 group-hover:text-accent-600 transition-colors">IoT Solutions</span><span class="block text-sm text-muted truncate">Sensors · Live monitoring · Alerts</span></span>
+            <span class="w-9 h-9 shrink-0 rounded-full border border-line grid place-items-center text-navy-900 transition group-hover:bg-navy-900 group-hover:text-white group-hover:border-navy-900"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+          <a href="drone-services.html" class="card card-hover group flex items-center gap-4 rounded-[1.5rem] p-5 min-w-0" data-reveal>
+            <span class="icon-fill w-12 h-12 shrink-0 rounded-2xl bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="5" r="2.5"/><circle cx="19" cy="5" r="2.5"/><circle cx="5" cy="19" r="2.5"/><circle cx="19" cy="19" r="2.5"/><rect x="9" y="9" width="6" height="6" rx="1.5"/><path d="M7 7l2 2M17 7l-2 2M7 17l2-2M17 17l-2-2"/></svg></span>
+            <span class="flex-1 min-w-0"><span class="block font-bold text-navy-900 group-hover:text-accent-600 transition-colors">Drone Services</span><span class="block text-sm text-muted truncate">Survey &amp; mapping · Inspection · Agriculture</span></span>
+            <span class="w-9 h-9 shrink-0 rounded-full border border-line grid place-items-center text-navy-900 transition group-hover:bg-navy-900 group-hover:text-white group-hover:border-navy-900"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+          <a href="it-consulting.html" class="card card-hover group flex items-center gap-4 rounded-[1.5rem] p-5 min-w-0" data-reveal>
+            <span class="icon-fill w-12 h-12 shrink-0 rounded-2xl bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></span>
+            <span class="flex-1 min-w-0"><span class="block font-bold text-navy-900 group-hover:text-accent-600 transition-colors">IT Consulting &amp; Security</span><span class="block text-sm text-muted truncate">IT strategy · Security audit · Compliance</span></span>
+            <span class="w-9 h-9 shrink-0 rounded-full border border-line grid place-items-center text-navy-900 transition group-hover:bg-navy-900 group-hover:text-white group-hover:border-navy-900"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="../js/components.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

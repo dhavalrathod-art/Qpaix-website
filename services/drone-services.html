@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Drone Services | Qpaix – Ahmedabad</title>
+  <meta name="description" content="Aerial survey, mapping, inspection and precision agriculture with trained, certified pilots. Certified pilots and smart software for land surveys, site inspections and crop monitoring, delivered as clear maps and reports.">
+  <link rel="icon" type="image/png" href="../img/Qpaix-logo.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://images.unsplash.com">
+
+  <script>document.documentElement.classList.add('js-reveal');</script>
+  <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+  <script src="../js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    /* Service image cards: photo zooms a little on hover */
+    .svc-card .svc-img { transition: transform .8s cubic-bezier(.4,0,.2,1); }
+    .svc-card:hover .svc-img { transform: scale(1.05); }
+    /* Process: dashed line between the step numbers (desktop) */
+    @media (min-width: 1024px) {
+      .step-line::before { content: ""; position: absolute; top: 1.375rem; left: 3.5rem; right: -1.25rem; border-top: 2px dashed rgba(255,255,255,.18); }
+      .step-line:last-child::before { display: none; }
+      /* Light step cards: small dashed connector to the next card */
+      .step-card:not(:last-child)::after { content: ""; position: absolute; top: 3.25rem; right: -0.95rem; width: .75rem; border-top: 2px dashed #ADC7D9; }
+    }
+  </style>
+</head>
+<!-- SERVICE DETAILS (Version 2 design). admin fields: see "Services" in docs/cms-fields.md -->
+<body data-page="services" data-header="pill" class="bg-canvas">
+
+  <div id="site-header"></div>
+
+  <main id="main">
+
+    <!-- ===================== 1. HERO (admin: title, hero_title, intro, hero_image, stats) ===================== -->
+    <section>
+      <div class="relative overflow-hidden bg-navy-950 text-white min-h-[560px] md:min-h-[640px] flex items-end">
+        <img src="https://images.unsplash.com/photo-1473968512647-3e447244af8f?w=1920&q=75&auto=format&fit=crop" alt="" class="absolute inset-0 w-full h-full object-cover" fetchpriority="high">
+        <div class="absolute inset-0 bg-gradient-to-t from-navy-950 via-navy-950/80 to-navy-950/30"></div>
+        <div class="absolute inset-0 bg-gradient-to-r from-navy-950/80 to-transparent"></div>
+        <div class="container relative pt-36 pb-12 md:pb-16 w-full">
+          <nav aria-label="Breadcrumb" class="text-sm text-navy-100">
+          <ol class="flex flex-wrap items-center gap-2">
+            <li><a href="../index.html" class="hover:text-white">Home</a></li>
+            <li aria-hidden="true" class="text-accent-400">/</li>
+            <li><a href="../services.html" class="hover:text-white">Services</a></li>
+            <li aria-hidden="true" class="text-accent-400">/</li>
+            <li aria-current="page" class="text-white font-medium">Drone Services</li>
+          </ol>
+        </nav>
+          <div class="mt-6 grid gap-10 lg:grid-cols-[1.4fr_1fr] lg:items-end">
+            <div>
+              <span class="inline-flex items-center gap-2.5 rounded-full border border-white/15 bg-white/10 backdrop-blur pl-1.5 pr-4 py-1.5 text-sm font-medium">
+                <span class="w-8 h-8 rounded-full bg-accent-500 text-navy-950 grid place-items-center"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="5" r="2.5"/><circle cx="19" cy="5" r="2.5"/><circle cx="5" cy="19" r="2.5"/><circle cx="19" cy="19" r="2.5"/><rect x="9" y="9" width="6" height="6" rx="1.5"/><path d="M7 7l2 2M17 7l-2 2M7 17l2-2M17 17l-2-2"/></svg></span>Drone Services
+              </span>
+              <h1 class="mt-5 text-4xl sm:text-5xl lg:text-[60px] font-extrabold tracking-tight leading-[1.05]">Aerial data that is fast, <span class="text-gradient">safe and accurate</span></h1>
+              <p class="mt-5 max-w-2xl text-lg text-navy-100 leading-relaxed">Certified pilots and smart software for land surveys, site inspections and crop monitoring, delivered as clear maps and reports.</p>
+              <div class="mt-8 flex flex-wrap gap-3">
+                <a href="../contact.html?service=Drone%20Services#contact-form" class="btn btn-accent btn-pill pl-6 pr-1.5 py-1.5 group">
+                Get a free quote
+                <span class="w-9 h-9 rounded-full bg-navy-950 text-accent-400 grid place-items-center transition-transform duration-500 group-hover:rotate-[-45deg]"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+              </a>
+                <a href="#offers" class="btn btn-outline-light btn-pill">What we offer</a>
+              </div>
+            </div>
+            <ul class="grid grid-cols-3 gap-3">
+              <li class="rounded-[1.5rem] border border-white/10 bg-white/[0.07] backdrop-blur p-4 md:p-5"><span class="block font-heading text-2xl md:text-3xl font-extrabold">10×</span><span class="mt-1 block text-xs md:text-sm text-navy-200 leading-snug">Faster than ground survey</span></li>
+              <li class="rounded-[1.5rem] border border-white/10 bg-white/[0.07] backdrop-blur p-4 md:p-5"><span class="block font-heading text-2xl md:text-3xl font-extrabold">2 cm</span><span class="mt-1 block text-xs md:text-sm text-navy-200 leading-snug">Mapping accuracy</span></li>
+              <li class="rounded-[1.5rem] border border-white/10 bg-white/[0.07] backdrop-blur p-4 md:p-5"><span class="block font-heading text-2xl md:text-3xl font-extrabold">DGCA</span><span class="mt-1 block text-xs md:text-sm text-navy-200 leading-snug">Certified pilots</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 2. OVERVIEW (admin: overview_title, overview_text, key_points, side_image) ===================== -->
+    <section class="bg-white">
+      <div class="container py-20 md:py-28 grid gap-12 lg:grid-cols-2 lg:items-center">
+        <div data-reveal>
+          <span class="eyebrow">Overview</span>
+          <h2 class="mt-4 text-3xl md:text-[44px] font-extrabold text-navy-900 tracking-tight leading-[1.1]">See more, in less time, without the risk</h2>
+          <p class="mt-5 text-lg text-muted leading-relaxed">Walking a large site, climbing a tower or checking every acre of a farm takes days and can be risky.</p>
+          <p class="mt-5 text-lg text-muted leading-relaxed">Our drones capture high-resolution images and data in hours. Our software turns it into maps, 3D models and reports you can act on.</p>
+          <ul class="mt-8 grid gap-3 sm:grid-cols-2">
+            <li class="flex items-start gap-3 rounded-2xl bg-canvas border border-line p-4"><span class="w-6 h-6 shrink-0 rounded-full bg-accent-500 text-navy-950 grid place-items-center"><svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span class="font-medium text-navy-900 leading-snug">DGCA-compliant flights</span></li>
+            <li class="flex items-start gap-3 rounded-2xl bg-canvas border border-line p-4"><span class="w-6 h-6 shrink-0 rounded-full bg-accent-500 text-navy-950 grid place-items-center"><svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span class="font-medium text-navy-900 leading-snug">High-resolution maps and 3D models</span></li>
+            <li class="flex items-start gap-3 rounded-2xl bg-canvas border border-line p-4"><span class="w-6 h-6 shrink-0 rounded-full bg-accent-500 text-navy-950 grid place-items-center"><svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span class="font-medium text-navy-900 leading-snug">Reports in easy formats</span></li>
+            <li class="flex items-start gap-3 rounded-2xl bg-canvas border border-line p-4"><span class="w-6 h-6 shrink-0 rounded-full bg-accent-500 text-navy-950 grid place-items-center"><svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span class="font-medium text-navy-900 leading-snug">Pan-Gujarat operations</span></li>
+          </ul>
+        </div>
+        <div class="relative" data-reveal>
+          <div class="rounded-[2rem] overflow-hidden aspect-[4/5] sm:aspect-[5/4] lg:aspect-[4/5]">
+            <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=1000&q=75&auto=format&fit=crop" alt="Drone Services at Qpaix" class="w-full h-full object-cover" loading="lazy">
+          </div>
+          <div class="absolute -bottom-6 left-4 sm:left-6 right-4 sm:right-auto sm:max-w-xs rounded-[1.5rem] bg-navy-900 text-white p-5 shadow-lift flex items-center gap-4">
+            <span class="w-12 h-12 shrink-0 rounded-2xl bg-accent-500 text-navy-950 grid place-items-center"><svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="5" r="2.5"/><circle cx="19" cy="5" r="2.5"/><circle cx="5" cy="19" r="2.5"/><circle cx="19" cy="19" r="2.5"/><rect x="9" y="9" width="6" height="6" rx="1.5"/><path d="M7 7l2 2M17 7l-2 2M7 17l2-2M17 17l-2-2"/></svg></span>
+            <span><span class="block font-heading text-2xl font-extrabold">10×</span><span class="block text-sm text-navy-200">Faster than ground survey</span></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 3. WHAT WE OFFER (admin: offerings[] = icon, title, text) ===================== -->
+    <section id="offers" class="scroll-mt-24">
+      <div class="container py-20 md:py-28">
+        <div class="grid gap-6 lg:grid-cols-2 lg:items-end" data-reveal>
+          <div>
+            <span class="eyebrow">What we offer</span>
+            <h2 class="mt-4 text-3xl md:text-[44px] font-extrabold text-navy-900 tracking-tight leading-[1.1]">Everything you need, under one roof</h2>
+          </div>
+          <p class="text-lg text-muted lg:pb-2">Pick one service or combine them. Our team plans, builds and supports the full solution.</p>
+        </div>
+        <div class="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <div class="card card-hover group p-7 rounded-[1.75rem]" data-reveal>
+            <div class="flex items-start justify-between">
+              <span class="icon-fill w-14 h-14 rounded-2xl bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3z"/><path d="M9 3v15M15 6v15"/></svg></span>
+              <span class="font-heading text-sm font-bold text-navy-200">01</span>
+            </div>
+            <h3 class="mt-6 text-xl font-bold text-navy-900">Land survey &amp; mapping</h3>
+            <p class="mt-2 text-muted leading-relaxed">Accurate maps, contours and 3D models for land, mines and construction sites.</p>
+          </div>
+          <div class="card card-hover group p-7 rounded-[1.75rem]" data-reveal>
+            <div class="flex items-start justify-between">
+              <span class="icon-fill w-14 h-14 rounded-2xl bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></span>
+              <span class="font-heading text-sm font-bold text-navy-200">02</span>
+            </div>
+            <h3 class="mt-6 text-xl font-bold text-navy-900">Inspection</h3>
+            <p class="mt-2 text-muted leading-relaxed">Safe inspection of towers, solar plants, roofs, pipelines and bridges.</p>
+          </div>
+          <div class="card card-hover group p-7 rounded-[1.75rem]" data-reveal>
+            <div class="flex items-start justify-between">
+              <span class="icon-fill w-14 h-14 rounded-2xl bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg></span>
+              <span class="font-heading text-sm font-bold text-navy-200">03</span>
+            </div>
+            <h3 class="mt-6 text-xl font-bold text-navy-900">Precision agriculture</h3>
+            <p class="mt-2 text-muted leading-relaxed">Crop health maps and spraying to improve yield and reduce chemical use.</p>
+          </div>
+          <div class="card card-hover group p-7 rounded-[1.75rem]" data-reveal>
+            <div class="flex items-start justify-between">
+              <span class="icon-fill w-14 h-14 rounded-2xl bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4M8 6h.01M16 6h.01M12 6h.01M12 10h.01M12 14h.01M16 10h.01M16 14h.01M8 10h.01M8 14h.01"/></svg></span>
+              <span class="font-heading text-sm font-bold text-navy-200">04</span>
+            </div>
+            <h3 class="mt-6 text-xl font-bold text-navy-900">Construction monitoring</h3>
+            <p class="mt-2 text-muted leading-relaxed">Weekly progress photos and volume measurement for project tracking.</p>
+          </div>
+          <div class="card card-hover group p-7 rounded-[1.75rem]" data-reveal>
+            <div class="flex items-start justify-between">
+              <span class="icon-fill w-14 h-14 rounded-2xl bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3z"/><circle cx="12" cy="13" r="3"/></svg></span>
+              <span class="font-heading text-sm font-bold text-navy-200">05</span>
+            </div>
+            <h3 class="mt-6 text-xl font-bold text-navy-900">Aerial photo &amp; video</h3>
+            <p class="mt-2 text-muted leading-relaxed">Professional aerial shoots for real estate, events and marketing.</p>
+          </div>
+          <div class="card card-hover group p-7 rounded-[1.75rem]" data-reveal>
+            <div class="flex items-start justify-between">
+              <span class="icon-fill w-14 h-14 rounded-2xl bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 10 5-10 5L2 7z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/></svg></span>
+              <span class="font-heading text-sm font-bold text-navy-200">06</span>
+            </div>
+            <h3 class="mt-6 text-xl font-bold text-navy-900">Data processing</h3>
+            <p class="mt-2 text-muted leading-relaxed">GIS-ready outputs, orthomosaics and reports from raw drone data.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 4. WHY QPAIX + PROCESS (admin: benefits[], process[]) ===================== -->
+    <section class="px-3 sm:px-4">
+      <div class="relative overflow-hidden rounded-[2rem] md:rounded-[2.5rem] bg-navy-900 bg-grid text-white">
+        <div class="absolute -top-32 -right-24 w-[420px] h-[420px] rounded-full bg-accent-500/20 blur-3xl"></div>
+        <div class="absolute -bottom-40 -left-24 w-[380px] h-[380px] rounded-full bg-accent-500/10 blur-3xl"></div>
+        <div class="container relative py-16 md:py-24">
+          <div class="grid gap-12 lg:grid-cols-[0.9fr_1.1fr]">
+            <div data-reveal>
+              <span class="eyebrow !text-accent-400">Why Qpaix</span>
+              <h2 class="mt-4 text-3xl md:text-[44px] font-extrabold tracking-tight leading-[1.1]">Why businesses choose Qpaix</h2>
+              <p class="mt-4 text-lg text-navy-100">A small, senior team in Ahmedabad that treats your project like our own.</p>
+            </div>
+            <ul class="grid gap-4 sm:grid-cols-2">
+              <li class="rounded-[1.5rem] border border-white/10 bg-white/[0.05] p-6" data-reveal>
+                <span class="w-10 h-10 rounded-full bg-accent-500 text-navy-950 grid place-items-center"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
+                <h3 class="mt-4 text-lg font-bold">Faster results</h3>
+                <p class="mt-1.5 text-sm text-navy-200 leading-relaxed">Survey in hours what takes days on the ground.</p>
+              </li>
+              <li class="rounded-[1.5rem] border border-white/10 bg-white/[0.05] p-6" data-reveal>
+                <span class="w-10 h-10 rounded-full bg-accent-500 text-navy-950 grid place-items-center"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
+                <h3 class="mt-4 text-lg font-bold">Safer for your team</h3>
+                <p class="mt-1.5 text-sm text-navy-200 leading-relaxed">No climbing towers or walking risky sites.</p>
+              </li>
+              <li class="rounded-[1.5rem] border border-white/10 bg-white/[0.05] p-6" data-reveal>
+                <span class="w-10 h-10 rounded-full bg-accent-500 text-navy-950 grid place-items-center"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
+                <h3 class="mt-4 text-lg font-bold">Data you can use</h3>
+                <p class="mt-1.5 text-sm text-navy-200 leading-relaxed">Clear maps and reports, not just photos.</p>
+              </li>
+              <li class="rounded-[1.5rem] border border-white/10 bg-white/[0.05] p-6" data-reveal>
+                <span class="w-10 h-10 rounded-full bg-accent-500 text-navy-950 grid place-items-center"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
+                <h3 class="mt-4 text-lg font-bold">Fully compliant</h3>
+                <p class="mt-1.5 text-sm text-navy-200 leading-relaxed">Certified pilots and permissions handled by us.</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 4b. HOW WE WORK (admin: process[]) ===================== -->
+    <section>
+      <div class="container py-20 md:py-28">
+        <div class="grid gap-6 lg:grid-cols-2 lg:items-end" data-reveal>
+          <div>
+            <span class="eyebrow">How we work</span>
+            <h2 class="mt-4 text-3xl md:text-[44px] font-extrabold text-navy-900 tracking-tight leading-[1.1]">Four clear steps, no surprises</h2>
+          </div>
+          <p class="text-lg text-muted lg:pb-2">You always know what is happening, what comes next and what it costs.</p>
+        </div>
+        <ol class="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <li class="step-card card card-hover relative p-7 rounded-[1.75rem]" data-reveal>
+            <div class="flex items-center justify-between">
+              <span class="relative z-10 w-12 h-12 rounded-full bg-accent-500 text-navy-950 grid place-items-center font-heading text-lg font-extrabold">1</span>
+              <span class="font-heading text-sm font-bold text-navy-200">Step 01</span>
+            </div>
+            <h3 class="mt-6 text-xl font-bold text-navy-900">Requirement call</h3>
+            <p class="mt-2 text-muted leading-relaxed">Understand the site, area and output you need.</p>
+          </li>
+          <li class="step-card card card-hover relative p-7 rounded-[1.75rem]" data-reveal>
+            <div class="flex items-center justify-between">
+              <span class="relative z-10 w-12 h-12 rounded-full bg-navy-900 text-white grid place-items-center font-heading text-lg font-extrabold">2</span>
+              <span class="font-heading text-sm font-bold text-navy-200">Step 02</span>
+            </div>
+            <h3 class="mt-6 text-xl font-bold text-navy-900">Flight planning</h3>
+            <p class="mt-2 text-muted leading-relaxed">Permissions, flight paths and safety checks.</p>
+          </li>
+          <li class="step-card card card-hover relative p-7 rounded-[1.75rem]" data-reveal>
+            <div class="flex items-center justify-between">
+              <span class="relative z-10 w-12 h-12 rounded-full bg-navy-900 text-white grid place-items-center font-heading text-lg font-extrabold">3</span>
+              <span class="font-heading text-sm font-bold text-navy-200">Step 03</span>
+            </div>
+            <h3 class="mt-6 text-xl font-bold text-navy-900">Capture</h3>
+            <p class="mt-2 text-muted leading-relaxed">Our pilots fly and capture data on site.</p>
+          </li>
+          <li class="step-card card card-hover relative p-7 rounded-[1.75rem]" data-reveal>
+            <div class="flex items-center justify-between">
+              <span class="relative z-10 w-12 h-12 rounded-full bg-navy-900 text-white grid place-items-center font-heading text-lg font-extrabold">4</span>
+              <span class="font-heading text-sm font-bold text-navy-200">Step 04</span>
+            </div>
+            <h3 class="mt-6 text-xl font-bold text-navy-900">Process &amp; deliver</h3>
+            <p class="mt-2 text-muted leading-relaxed">Maps, 3D models and reports delivered to you.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== 5. TECHNOLOGIES (admin: technologies[]) ===================== -->
+    <section class="bg-dots">
+      <div class="container py-20 md:py-24 text-center">
+        <div data-reveal>
+          <span class="eyebrow justify-center">Technologies</span>
+          <h2 class="mt-4 text-3xl md:text-[40px] font-extrabold text-navy-900 tracking-tight leading-[1.1]">Tools we use for Drone Services</h2>
+        </div>
+        <ul class="mt-10 flex flex-wrap justify-center gap-3 max-w-4xl mx-auto" data-reveal>
+          <li class="rounded-full bg-white border border-line px-5 py-2.5 text-sm md:text-base font-semibold text-navy-900 shadow-sm transition hover:border-accent-500 hover:text-accent-600">DJI Enterprise</li>
+          <li class="rounded-full bg-white border border-line px-5 py-2.5 text-sm md:text-base font-semibold text-navy-900 shadow-sm transition hover:border-accent-500 hover:text-accent-600">Pix4D</li>
+          <li class="rounded-full bg-white border border-line px-5 py-2.5 text-sm md:text-base font-semibold text-navy-900 shadow-sm transition hover:border-accent-500 hover:text-accent-600">DroneDeploy</li>
+          <li class="rounded-full bg-white border border-line px-5 py-2.5 text-sm md:text-base font-semibold text-navy-900 shadow-sm transition hover:border-accent-500 hover:text-accent-600">QGIS</li>
+          <li class="rounded-full bg-white border border-line px-5 py-2.5 text-sm md:text-base font-semibold text-navy-900 shadow-sm transition hover:border-accent-500 hover:text-accent-600">ArcGIS</li>
+          <li class="rounded-full bg-white border border-line px-5 py-2.5 text-sm md:text-base font-semibold text-navy-900 shadow-sm transition hover:border-accent-500 hover:text-accent-600">AutoCAD</li>
+          <li class="rounded-full bg-white border border-line px-5 py-2.5 text-sm md:text-base font-semibold text-navy-900 shadow-sm transition hover:border-accent-500 hover:text-accent-600">Multispectral sensors</li>
+          <li class="rounded-full bg-white border border-line px-5 py-2.5 text-sm md:text-base font-semibold text-navy-900 shadow-sm transition hover:border-accent-500 hover:text-accent-600">Thermal cameras</li>
+          <li class="rounded-full bg-white border border-line px-5 py-2.5 text-sm md:text-base font-semibold text-navy-900 shadow-sm transition hover:border-accent-500 hover:text-accent-600">RTK GPS</li>
+          <li class="rounded-full bg-white border border-line px-5 py-2.5 text-sm md:text-base font-semibold text-navy-900 shadow-sm transition hover:border-accent-500 hover:text-accent-600">Python</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== 6. RELATED PROJECTS (admin: related_projects[] from Portfolio) ===================== -->
+    <section class="bg-white">
+      <div class="container py-20 md:py-28">
+        <div class="flex flex-wrap items-end justify-between gap-6" data-reveal>
+          <div class="max-w-2xl">
+            <span class="eyebrow">Our work</span>
+            <h2 class="mt-4 text-3xl md:text-[44px] font-extrabold text-navy-900 tracking-tight leading-[1.1]">Recent Drone Services projects</h2>
+          </div>
+          <a href="../portfolio.html?service=drone-services" class="btn btn-outline btn-pill">View all work</a>
+        </div>
+        <div class="mt-12 grid gap-5 md:grid-cols-2">
+          <a href="../portfolio/drone-crop-health-monitoring.html" class="svc-card group relative block rounded-[2rem] overflow-hidden aspect-[4/3] md:aspect-[16/11] text-white" data-reveal>
+            <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=1000&q=75&auto=format&fit=crop" alt="" class="svc-img absolute inset-0 w-full h-full object-cover" loading="lazy">
+            <div class="absolute inset-0 bg-gradient-to-t from-navy-950 via-navy-950/40 to-transparent"></div>
+            <span class="absolute top-5 left-5 badge bg-white/15 text-white backdrop-blur">Agriculture</span>
+            <span class="absolute top-4 right-4 w-11 h-11 rounded-full bg-white text-navy-900 grid place-items-center transition-transform duration-500 group-hover:rotate-[-45deg] group-hover:bg-accent-500"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            <div class="absolute inset-x-0 bottom-0 p-6 md:p-8">
+              <h3 class="text-xl md:text-2xl font-extrabold">Drone crop health monitoring</h3>
+              <p class="mt-2 inline-flex items-center gap-2 text-sm text-navy-100"><svg class="w-4 h-4 text-accent-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.5 8.5-5-5L2 17"/><path d="M16 7h6v6"/></svg>Mapped 1,200 acres; yield up 15%</p>
+            </div>
+          </a>
+          <a href="../portfolio/solar-plant-inspection.html" class="svc-card group relative block rounded-[2rem] overflow-hidden aspect-[4/3] md:aspect-[16/11] text-white" data-reveal>
+            <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=1000&q=75&auto=format&fit=crop" alt="" class="svc-img absolute inset-0 w-full h-full object-cover" loading="lazy">
+            <div class="absolute inset-0 bg-gradient-to-t from-navy-950 via-navy-950/40 to-transparent"></div>
+            <span class="absolute top-5 left-5 badge bg-white/15 text-white backdrop-blur">Energy</span>
+            <span class="absolute top-4 right-4 w-11 h-11 rounded-full bg-white text-navy-900 grid place-items-center transition-transform duration-500 group-hover:rotate-[-45deg] group-hover:bg-accent-500"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            <div class="absolute inset-x-0 bottom-0 p-6 md:p-8">
+              <h3 class="text-xl md:text-2xl font-extrabold">Solar plant inspection</h3>
+              <p class="mt-2 inline-flex items-center gap-2 text-sm text-navy-100"><svg class="w-4 h-4 text-accent-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.5 8.5-5-5L2 17"/><path d="M16 7h6v6"/></svg>Found faulty panels across 50 MW in 2 days</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 7. FAQ (admin: faqs[]) ===================== -->
+    <section class="bg-canvas">
+      <div class="container py-20 md:py-28 grid gap-12 lg:grid-cols-[0.8fr_1.2fr]">
+        <div class="lg:sticky lg:top-28 self-start" data-reveal>
+          <span class="eyebrow">FAQ</span>
+          <h2 class="mt-4 text-3xl md:text-[44px] font-extrabold text-navy-900 tracking-tight leading-[1.1]">Questions about Drone Services</h2>
+          <p class="mt-4 text-lg text-muted">Still unsure? <a href="../contact.html?service=Drone%20Services#contact-form" class="font-semibold text-navy-900 hover:text-accent-600">Ask our team</a>. We reply within one business day.</p>
+        </div>
+        <div class="space-y-3">
+          <details class="faq rounded-[1.5rem] bg-white border border-line" data-reveal>
+            <summary class="flex items-center justify-between gap-4 p-5 md:p-6 font-semibold text-navy-900">Are your pilots certified?
+              <span class="faq-icon shrink-0 w-9 h-9 rounded-full bg-canvas grid place-items-center text-lg transition-transform">+</span></summary>
+            <p class="px-5 md:px-6 pb-6 -mt-1 text-muted leading-relaxed">Yes. Our pilots are DGCA-certified, and we handle all flight permissions as per Indian drone rules.</p>
+          </details>
+          <details class="faq rounded-[1.5rem] bg-white border border-line" data-reveal>
+            <summary class="flex items-center justify-between gap-4 p-5 md:p-6 font-semibold text-navy-900">Which areas do you cover?
+              <span class="faq-icon shrink-0 w-9 h-9 rounded-full bg-canvas grid place-items-center text-lg transition-transform">+</span></summary>
+            <p class="px-5 md:px-6 pb-6 -mt-1 text-muted leading-relaxed">We work across Gujarat and take projects in other states on request.</p>
+          </details>
+          <details class="faq rounded-[1.5rem] bg-white border border-line" data-reveal>
+            <summary class="flex items-center justify-between gap-4 p-5 md:p-6 font-semibold text-navy-900">What will I receive after the survey?
+              <span class="faq-icon shrink-0 w-9 h-9 rounded-full bg-canvas grid place-items-center text-lg transition-transform">+</span></summary>
+            <p class="px-5 md:px-6 pb-6 -mt-1 text-muted leading-relaxed">You get maps, 3D models, measurements and a clear report, in formats like PDF, KML, DWG or GeoTIFF.</p>
+          </details>
+          <details class="faq rounded-[1.5rem] bg-white border border-line" data-reveal>
+            <summary class="flex items-center justify-between gap-4 p-5 md:p-6 font-semibold text-navy-900">Can drones fly in any weather?
+              <span class="faq-icon shrink-0 w-9 h-9 rounded-full bg-canvas grid place-items-center text-lg transition-transform">+</span></summary>
+            <p class="px-5 md:px-6 pb-6 -mt-1 text-muted leading-relaxed">Drones need dry weather and moderate wind. We plan flights around the forecast to keep data accurate.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 8. OTHER SERVICES ===================== -->
+    <section class="bg-white">
+      <div class="container py-20 md:py-24">
+        <div class="flex flex-wrap items-end justify-between gap-6" data-reveal>
+          <div>
+            <span class="eyebrow">Explore more</span>
+            <h2 class="mt-4 text-3xl md:text-[40px] font-extrabold text-navy-900 tracking-tight leading-[1.1]">Other services</h2>
+          </div>
+          <a href="../services.html" class="btn btn-outline btn-pill">All services</a>
+        </div>
+        <div class="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <a href="software-development.html" class="card card-hover group flex items-center gap-4 rounded-[1.5rem] p-5 min-w-0" data-reveal>
+            <span class="icon-fill w-12 h-12 shrink-0 rounded-2xl bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></svg></span>
+            <span class="flex-1 min-w-0"><span class="block font-bold text-navy-900 group-hover:text-accent-600 transition-colors">Software Development</span><span class="block text-sm text-muted truncate">Web apps · Mobile apps · ERP &amp; CRM</span></span>
+            <span class="w-9 h-9 shrink-0 rounded-full border border-line grid place-items-center text-navy-900 transition group-hover:bg-navy-900 group-hover:text-white group-hover:border-navy-900"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+          <a href="enterprise-ai.html" class="card card-hover group flex items-center gap-4 rounded-[1.5rem] p-5 min-w-0" data-reveal>
+            <span class="icon-fill w-12 h-12 shrink-0 rounded-2xl bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8V4H8"/><rect x="4" y="8" width="16" height="12" rx="2"/><path d="M2 14h2M20 14h2M15 13v2M9 13v2"/></svg></span>
+            <span class="flex-1 min-w-0"><span class="block font-bold text-navy-900 group-hover:text-accent-600 transition-colors">Enterprise AI Solutions</span><span class="block text-sm text-muted truncate">AI chatbots · Document AI · Automation</span></span>
+            <span class="w-9 h-9 shrink-0 rounded-full border border-line grid place-items-center text-navy-900 transition group-hover:bg-navy-900 group-hover:text-white group-hover:border-navy-900"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+          <a href="data-analytics.html" class="card card-hover group flex items-center gap-4 rounded-[1.5rem] p-5 min-w-0" data-reveal>
+            <span class="icon-fill w-12 h-12 shrink-0 rounded-2xl bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 16v-4M12 16V8M17 16v-7"/></svg></span>
+            <span class="flex-1 min-w-0"><span class="block font-bold text-navy-900 group-hover:text-accent-600 transition-colors">Data Analytics</span><span class="block text-sm text-muted truncate">Dashboards · Reports · Data cleanup</span></span>
+            <span class="w-9 h-9 shrink-0 rounded-full border border-line grid place-items-center text-navy-900 transition group-hover:bg-navy-900 group-hover:text-white group-hover:border-navy-900"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+          <a href="cloud-services.html" class="card card-hover group flex items-center gap-4 rounded-[1.5rem] p-5 min-w-0" data-reveal>
+            <span class="icon-fill w-12 h-12 shrink-0 rounded-2xl bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg></span>
+            <span class="flex-1 min-w-0"><span class="block font-bold text-navy-900 group-hover:text-accent-600 transition-colors">Cloud Platform Services</span><span class="block text-sm text-muted truncate">Migration · DevOps · Cost control</span></span>
+            <span class="w-9 h-9 shrink-0 rounded-full border border-line grid place-items-center text-navy-900 transition group-hover:bg-navy-900 group-hover:text-white group-hover:border-navy-900"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+          <a href="iot-solutions.html" class="card card-hover group flex items-center gap-4 rounded-[1.5rem] p-5 min-w-0" data-reveal>
+            <span class="icon-fill w-12 h-12 shrink-0 rounded-2xl bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M10 2v3M14 2v3M10 19v3M14 19v3M2 10h3M2 14h3M19 10h3M19 14h3"/></svg></span>
+            <span class="flex-1 min-w-0"><span class="block font-bold text-navy-900 group-hover:text-accent-600 transition-colors">IoT Solutions</span><span class="block text-sm text-muted truncate">Sensors · Live monitoring · Alerts</span></span>
+            <span class="w-9 h-9 shrink-0 rounded-full border border-line grid place-items-center text-navy-900 transition group-hover:bg-navy-900 group-hover:text-white group-hover:border-navy-900"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+          <a href="it-consulting.html" class="card card-hover group flex items-center gap-4 rounded-[1.5rem] p-5 min-w-0" data-reveal>
+            <span class="icon-fill w-12 h-12 shrink-0 rounded-2xl bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></span>
+            <span class="flex-1 min-w-0"><span class="block font-bold text-navy-900 group-hover:text-accent-600 transition-colors">IT Consulting &amp; Security</span><span class="block text-sm text-muted truncate">IT strategy · Security audit · Compliance</span></span>
+            <span class="w-9 h-9 shrink-0 rounded-full border border-line grid place-items-center text-navy-900 transition group-hover:bg-navy-900 group-hover:text-white group-hover:border-navy-900"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="../js/components.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

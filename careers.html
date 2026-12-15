@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Careers | Qpaix – Jobs in Ahmedabad for Developers, AI, QA & Designers</title>
+  <meta name="description" content="Join Qpaix in Ahmedabad. We're hiring Java and React developers, an AI/ML engineer, a QA engineer and a UI/UX designer. See open roles and apply online.">
+  <link rel="icon" type="image/png" href="img/Qpaix-logo.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <script>document.documentElement.classList.add('js-reveal');</script>
+  <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+  <script src="js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    #openings, #apply { scroll-margin-top: 6.5rem; }
+    .job.is-open { border-color: rgba(6,182,212,.45); box-shadow: 0 8px 30px rgba(4,36,57,.10); }
+    .job.is-open .job-chevron { transform: rotate(180deg); }
+    .field.is-invalid { border-color: #F87171; box-shadow: 0 0 0 4px rgba(248,113,113,.15); }
+    .field-error { display: none; margin-top: .375rem; font-size: .8125rem; color: #DC2626; }
+    .field.is-invalid + .field-error, .drop.is-invalid ~ .field-error { display: block; }
+    /* Resume drop zone */
+    .drop { border: 1.5px dashed #CBD5E1; border-radius: 1rem; background: #F8FAFC; transition: border-color .2s, background-color .2s; }
+    .drop:hover, .drop.is-drag { border-color: #06B6D4; background: #ECFEFF; }
+    .drop.is-invalid { border-color: #F87171; background: #FEF2F2; }
+    .drop:focus-within { border-color: #06B6D4; box-shadow: 0 0 0 4px rgba(6,182,212,.18); }
+    /* Flash on the position field after "Apply now" */
+    @keyframes pick { 0%, 100% { box-shadow: 0 0 0 0 rgba(6,182,212,0); } 30% { box-shadow: 0 0 0 6px rgba(6,182,212,.35); } }
+    .field.is-picked { border-color: #06B6D4; animation: pick 1.2s ease 2; }
+    @media (prefers-reduced-motion: reduce) { .field.is-picked { animation: none; } }
+  </style>
+</head>
+<!-- CAREERS page (Version 2 design: rounded header + rounded footer) -->
+<body data-page="careers" data-header="pill" class="bg-canvas">
+
+  <div id="site-header"></div>
+
+  <main id="main">
+
+    <!-- ===================== 1. BANNER ===================== -->
+    <section class="relative overflow-hidden bg-navy-950 bg-grid text-white">
+      <div class="absolute -top-40 -right-32 w-[520px] h-[520px] rounded-full bg-accent-500/20 blur-3xl"></div>
+      <div class="absolute -bottom-56 -left-40 w-[460px] h-[460px] rounded-full bg-accent-500/10 blur-3xl"></div>
+      <div class="container relative pt-32 md:pt-40 pb-20 md:pb-28">
+        <nav aria-label="Breadcrumb" class="text-sm text-navy-100">
+          <ol class="flex items-center gap-2">
+            <li><a href="index.html" class="hover:text-white">Home</a></li>
+            <li aria-hidden="true" class="text-accent-400">/</li>
+            <li aria-current="page" class="text-white font-medium">Careers</li>
+          </ol>
+        </nav>
+        <div class="mt-5 grid gap-10 lg:grid-cols-[1.3fr_1fr] lg:items-end">
+          <div>
+            <span class="inline-flex items-center gap-2 rounded-full border border-accent-400/30 bg-accent-500/10 px-4 py-1.5 text-sm font-medium text-accent-300">
+              <span class="relative flex w-2 h-2"><span class="absolute inline-flex w-full h-full rounded-full bg-accent-400 opacity-75 animate-ping"></span><span class="relative inline-flex w-2 h-2 rounded-full bg-accent-400"></span></span>
+              We're hiring for 5 roles
+            </span>
+            <h1 class="mt-5 text-4xl sm:text-5xl lg:text-[64px] font-extrabold tracking-tight leading-[1.05]">Build your career with <span class="text-gradient">Qpaix</span></h1>
+            <p class="mt-5 max-w-xl text-lg text-navy-100 leading-relaxed">Work on real software, AI and cloud projects for Indian businesses, with a small team that helps you learn and grow every week.</p>
+            <div class="mt-8 flex flex-wrap gap-3">
+              <a href="#openings" class="btn btn-accent btn-pill btn-lg">See open roles</a>
+              <a href="#apply" class="btn btn-outline-light btn-pill btn-lg" data-apply="General application">Send your resume</a>
+            </div>
+          </div>
+          <!-- admin: hero stats -->
+          <ul class="grid grid-cols-3 gap-3">
+            <li class="rounded-[1.5rem] border border-white/10 bg-white/[0.06] p-5 backdrop-blur"><span class="block font-heading text-3xl md:text-4xl font-extrabold">5</span><span class="mt-1 block text-sm text-navy-200">Open roles</span></li>
+            <li class="rounded-[1.5rem] border border-white/10 bg-white/[0.06] p-5 backdrop-blur"><span class="block font-heading text-3xl md:text-4xl font-extrabold">30+</span><span class="mt-1 block text-sm text-navy-200">Team members</span></li>
+            <li class="rounded-[1.5rem] border border-white/10 bg-white/[0.06] p-5 backdrop-blur"><span class="block font-heading text-3xl md:text-4xl font-extrabold">2019</span><span class="mt-1 block text-sm text-navy-200">Since</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 2. WHY WORK WITH US ===================== -->
+    <section class="bg-white">
+      <div class="container py-20 md:py-28">
+        <div class="grid gap-6 lg:grid-cols-2 lg:items-end" data-reveal>
+          <div>
+            <span class="eyebrow">Why Qpaix</span>
+            <h2 class="mt-4 text-3xl md:text-[44px] font-extrabold text-navy-900 tracking-tight leading-[1.1]">A place to do your best work</h2>
+          </div>
+          <p class="text-lg text-muted lg:pb-2">We're a growing team in Ahmedabad. Here's what you can expect when you join us.</p>
+        </div>
+        <!-- admin: perks (icon, title, text) -->
+        <div class="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <div class="card card-hover group p-7 rounded-[1.75rem]" data-reveal>
+            <div class="flex items-start justify-between">
+              <span class="icon-fill w-14 h-14 rounded-2xl bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg></span>
+              <span class="font-heading text-sm font-bold text-navy-200">01</span>
+            </div>
+            <h3 class="mt-6 text-xl font-bold text-navy-900">Real client projects</h3>
+            <p class="mt-2 text-muted leading-relaxed">Work on live products for real businesses from your first month, not just practice tasks.</p>
+          </div>
+          <div class="card card-hover group p-7 rounded-[1.75rem]" data-reveal>
+            <div class="flex items-start justify-between">
+              <span class="icon-fill w-14 h-14 rounded-2xl bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M8 7h8M8 11h6"/></svg></span>
+              <span class="font-heading text-sm font-bold text-navy-200">02</span>
+            </div>
+            <h3 class="mt-6 text-xl font-bold text-navy-900">Learning every week</h3>
+            <p class="mt-2 text-muted leading-relaxed">Internal tech talks, paid courses and a senior who reviews your code and helps you grow.</p>
+          </div>
+          <div class="card card-hover group p-7 rounded-[1.75rem]" data-reveal>
+            <div class="flex items-start justify-between">
+              <span class="icon-fill w-14 h-14 rounded-2xl bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.5 8.5-5-5L2 17"/><path d="M16 7h6v6"/></svg></span>
+              <span class="font-heading text-sm font-bold text-navy-200">03</span>
+            </div>
+            <h3 class="mt-6 text-xl font-bold text-navy-900">Clear growth path</h3>
+            <p class="mt-2 text-muted leading-relaxed">Regular reviews twice a year with honest feedback, raises and promotions based on your work.</p>
+          </div>
+          <div class="card card-hover group p-7 rounded-[1.75rem]" data-reveal>
+            <div class="flex items-start justify-between">
+              <span class="icon-fill w-14 h-14 rounded-2xl bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
+              <span class="font-heading text-sm font-bold text-navy-200">04</span>
+            </div>
+            <h3 class="mt-6 text-xl font-bold text-navy-900">Friendly, small team</h3>
+            <p class="mt-2 text-muted leading-relaxed">No heavy hierarchy. You can talk to anyone, including the founder, about any idea.</p>
+          </div>
+          <div class="card card-hover group p-7 rounded-[1.75rem]" data-reveal>
+            <div class="flex items-start justify-between">
+              <span class="icon-fill w-14 h-14 rounded-2xl bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span>
+              <span class="font-heading text-sm font-bold text-navy-200">05</span>
+            </div>
+            <h3 class="mt-6 text-xl font-bold text-navy-900">Work-life balance</h3>
+            <p class="mt-2 text-muted leading-relaxed">Fixed office hours, Mon–Sat 10 AM to 7 PM, with alternate Saturdays off and paid leave.</p>
+          </div>
+          <div class="card card-hover group p-7 rounded-[1.75rem]" data-reveal>
+            <div class="flex items-start justify-between">
+              <span class="icon-fill w-14 h-14 rounded-2xl bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></span>
+              <span class="font-heading text-sm font-bold text-navy-200">06</span>
+            </div>
+            <h3 class="mt-6 text-xl font-bold text-navy-900">Celebrations together</h3>
+            <p class="mt-2 text-muted leading-relaxed">Festival parties, birthdays, team outings and lunches. We enjoy working together.</p>
+          </div>
+        </div>
+
+        <!-- Life at Qpaix photos -->
+        <div class="mt-5 grid gap-5 sm:grid-cols-3" data-reveal>
+          <img src="img/03.jpeg" alt="The Qpaix team together at the office" class="w-full h-56 md:h-64 rounded-[1.75rem] object-cover object-[center_38%] sm:col-span-2" loading="lazy">
+          <img src="img/01.jpeg" alt="Inside the Qpaix office" class="w-full h-56 md:h-64 rounded-[1.75rem] object-cover" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 3. OPEN POSITIONS ===================== -->
+    <!-- admin: list of jobs where status = open (one <article class="job"> per job) -->
+    <section id="openings">
+      <div class="container py-20 md:py-28">
+        <div class="grid gap-6 lg:grid-cols-2 lg:items-end" data-reveal>
+          <div>
+            <span class="eyebrow">Open positions</span>
+            <h2 class="mt-4 text-3xl md:text-[44px] font-extrabold text-navy-900 tracking-tight leading-[1.1]">Find your next role</h2>
+          </div>
+          <p class="text-lg text-muted lg:pb-2">Click <span class="font-semibold text-navy-900">View details</span> to read more, or <span class="font-semibold text-navy-900">Apply now</span> to go straight to the form with the role already filled in.</p>
+        </div>
+
+        <div class="mt-12 grid gap-5">
+          <!-- admin fields: title, department, experience, job_type, location, openings, summary, skills[], responsibilities[], requirements[], good_to_have[], status (open/closed) -->
+          <article class="job card rounded-[1.75rem] overflow-hidden" data-job="java-developer" data-dept="Development" data-reveal>
+            <div class="p-6 md:p-8 grid gap-6 lg:grid-cols-[1fr_auto] lg:items-center">
+              <div class="min-w-0">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="badge bg-accent-50 text-accent-700">Development</span>
+                  <span class="badge badge-navy">2 openings</span>
+                </div>
+                <h3 class="mt-4 text-xl md:text-2xl font-extrabold text-navy-900 tracking-tight">Java Developer</h3>
+                <ul class="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-sm text-muted">
+                  <li class="inline-flex items-center gap-1.5"><svg class="w-4 h-4 text-accent-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2M2 13h20"/></svg>2–4 years</li>
+                  <li class="inline-flex items-center gap-1.5"><svg class="w-4 h-4 text-accent-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>Full-time</li>
+                  <li class="inline-flex items-center gap-1.5"><svg class="w-4 h-4 text-accent-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Ahmedabad (On-site)</li>
+                </ul>
+                <p class="mt-4 text-muted leading-relaxed max-w-2xl">Build and maintain business applications and APIs for our clients across India using Java and Spring Boot.</p>
+                <ul class="mt-4 flex flex-wrap gap-2" aria-label="Key skills">
+                  <li class="rounded-full bg-canvas border border-line px-3 py-1 text-xs font-medium text-navy-900">Java</li><li class="rounded-full bg-canvas border border-line px-3 py-1 text-xs font-medium text-navy-900">Spring Boot</li><li class="rounded-full bg-canvas border border-line px-3 py-1 text-xs font-medium text-navy-900">MySQL</li><li class="rounded-full bg-canvas border border-line px-3 py-1 text-xs font-medium text-navy-900">REST APIs</li><li class="rounded-full bg-canvas border border-line px-3 py-1 text-xs font-medium text-navy-900">Git</li>
+                </ul>
+              </div>
+              <div class="grid sm:flex sm:flex-wrap lg:flex-col gap-3 lg:items-stretch lg:min-w-[190px]">
+                <button type="button" class="btn btn-primary btn-pill pl-6 pr-1.5 py-1.5 group justify-between" data-apply="Java Developer">
+                  Apply now
+                  <span class="w-9 h-9 rounded-full bg-accent-500 text-navy-950 grid place-items-center transition-transform duration-500 group-hover:rotate-[-45deg]"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                </button>
+                <button type="button" class="btn btn-outline btn-pill job-toggle" aria-expanded="false" aria-controls="job-java-developer">
+                  <span data-toggle-text>View details</span>
+                  <span class="job-chevron transition-transform duration-300"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+                </button>
+              </div>
+            </div>
+            <div id="job-java-developer" class="job-panel" hidden>
+              <div class="border-t border-line bg-canvas/60 p-6 md:p-8 grid gap-8 md:grid-cols-2">
+                <div>
+                  <h4 class="font-heading font-bold text-navy-900">What you'll do</h4>
+                  <ul class="mt-4 space-y-3 text-sm text-ink/80 leading-relaxed">
+                      <li class="flex gap-3"><span class="mt-1 w-5 h-5 shrink-0 rounded-full bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>Build new features and REST APIs with Java and Spring Boot</span></li>
+                      <li class="flex gap-3"><span class="mt-1 w-5 h-5 shrink-0 rounded-full bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>Design database tables and write clean, fast queries</span></li>
+                      <li class="flex gap-3"><span class="mt-1 w-5 h-5 shrink-0 rounded-full bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>Fix bugs and improve the speed of live applications</span></li>
+                      <li class="flex gap-3"><span class="mt-1 w-5 h-5 shrink-0 rounded-full bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>Join client calls and weekly demos with the project team</span></li>
+                  </ul>
+                </div>
+                <div>
+                  <h4 class="font-heading font-bold text-navy-900">What we're looking for</h4>
+                  <ul class="mt-4 space-y-3 text-sm text-ink/80 leading-relaxed">
+                      <li class="flex gap-3"><span class="mt-1 w-5 h-5 shrink-0 rounded-full bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>2–4 years of hands-on Java and Spring Boot experience</span></li>
+                      <li class="flex gap-3"><span class="mt-1 w-5 h-5 shrink-0 rounded-full bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>Good knowledge of SQL (MySQL or PostgreSQL)</span></li>
+                      <li class="flex gap-3"><span class="mt-1 w-5 h-5 shrink-0 rounded-full bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>Comfortable with Git and code reviews</span></li>
+                      <li class="flex gap-3"><span class="mt-1 w-5 h-5 shrink-0 rounded-full bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>Clear communication in English or Gujarati/Hindi</span></li>
+                  </ul>
+                  <p class="mt-6 text-sm text-muted"><span class="font-semibold text-navy-900">Good to have:</span> Microservices, AWS basics, Docker</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- admin fields: title, department, experience, job_type, location, openings, summary, skills[], responsibilities[], requirements[], good_to_have[], status (open/closed) -->
+          <article class="job card rounded-[1.75rem] overflow-hidden" data-job="react-developer" data-dept="Development" data-reveal>
+            <div class="p-6 md:p-8 grid gap-6 lg:grid-cols-[1fr_auto] lg:items-center">
+              <div class="min-w-0">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="badge bg-accent-50 text-accent-700">Development</span>
+                  <span class="badge badge-navy">1 opening</span>
+                </div>
+                <h3 class="mt-4 text-xl md:text-2xl font-extrabold text-navy-900 tracking-tight">React.js Developer</h3>
+                <ul class="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-sm text-muted">
+                  <li class="inline-flex items-center gap-1.5"><svg class="w-4 h-4 text-accent-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2M2 13h20"/></svg>1–3 years</li>
+                  <li class="inline-flex items-center gap-1.5"><svg class="w-4 h-4 text-accent-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>Full-time</li>
+                  <li class="inline-flex items-center gap-1.5"><svg class="w-4 h-4 text-accent-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Ahmedabad (On-site)</li>
+                </ul>
+                <p class="mt-4 text-muted leading-relaxed max-w-2xl">Turn designs into fast, responsive web apps and dashboards that business owners enjoy using every day.</p>
+                <ul class="mt-4 flex flex-wrap gap-2" aria-label="Key skills">
+                  <li class="rounded-full bg-canvas border border-line px-3 py-1 text-xs font-medium text-navy-900">React</li><li class="rounded-full bg-canvas border border-line px-3 py-1 text-xs font-medium text-navy-900">JavaScript</li><li class="rounded-full bg-canvas border border-line px-3 py-1 text-xs font-medium text-navy-900">Tailwind CSS</li><li class="rounded-full bg-canvas border border-line px-3 py-1 text-xs font-medium text-navy-900">REST APIs</li>
+                </ul>
+              </div>
+              <div class="grid sm:flex sm:flex-wrap lg:flex-col gap-3 lg:items-stretch lg:min-w-[190px]">
+                <button type="button" class="btn btn-primary btn-pill pl-6 pr-1.5 py-1.5 group justify-between" data-apply="React.js Developer">
+                  Apply now
+                  <span class="w-9 h-9 rounded-full bg-accent-500 text-navy-950 grid place-items-center transition-transform duration-500 group-hover:rotate-[-45deg]"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                </button>
+                <button type="button" class="btn btn-outline btn-pill job-toggle" aria-expanded="false" aria-controls="job-react-developer">
+                  <span data-toggle-text>View details</span>
+                  <span class="job-chevron transition-transform duration-300"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+                </button>
+              </div>
+            </div>
+            <div id="job-react-developer" class="job-panel" hidden>
+              <div class="border-t border-line bg-canvas/60 p-6 md:p-8 grid gap-8 md:grid-cols-2">
+                <div>
+                  <h4 class="font-heading font-bold text-navy-900">What you'll do</h4>
+                  <ul class="mt-4 space-y-3 text-sm text-ink/80 leading-relaxed">
+                      <li class="flex gap-3"><span class="mt-1 w-5 h-5 shrink-0 rounded-full bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>Build pages and reusable components in React</span></li>
+                      <li class="flex gap-3"><span class="mt-1 w-5 h-5 shrink-0 rounded-full bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>Connect screens to APIs and handle loading and errors well</span></li>
+                      <li class="flex gap-3"><span class="mt-1 w-5 h-5 shrink-0 rounded-full bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>Make every screen work smoothly on mobile and desktop</span></li>
+                      <li class="flex gap-3"><span class="mt-1 w-5 h-5 shrink-0 rounded-full bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>Work closely with designers and backend developers</span></li>
+                  </ul>
+                </div>
+                <div>
+                  <h4 class="font-heading font-bold text-navy-900">What we're looking for</h4>
+                  <ul class="mt-4 space-y-3 text-sm text-ink/80 leading-relaxed">
+                      <li class="flex gap-3"><span class="mt-1 w-5 h-5 shrink-0 rounded-full bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>1–3 years of experience with React and modern JavaScript</span></li>
+                      <li class="flex gap-3"><span class="mt-1 w-5 h-5 shrink-0 rounded-full bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>Good HTML, CSS and responsive design skills</span></li>
+                      <li class="flex gap-3"><span class="mt-1 w-5 h-5 shrink-0 rounded-full bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>Experience calling REST APIs</span></li>
+                      <li class="flex gap-3"><span class="mt-1 w-5 h-5 shrink-0 rounded-full bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>An eye for detail and clean code</span></li>
+                  </ul>
+                  <p class="mt-6 text-sm text-muted"><span class="font-semibold text-navy-900">Good to have:</span> Next.js, TypeScript, Redux or Zustand</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- admin fields: title, department, experience, job_type, location, openings, summary, skills[], responsibilities[], requirements[], good_to_have[], status (open/closed) -->
+          <article class="job card rounded-[1.75rem] overflow-hidden" data-job="ai-ml-engineer" data-dept="AI" data-reveal>
+            <div class="p-6 md:p-8 grid gap-6 lg:grid-cols-[1fr_auto] lg:items-center">
+              <div class="min-w-0">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="badge bg-violet-50 text-violet-700">AI</span>
+                  <span class="badge badge-navy">1 opening</span>
+                </div>
+                <h3 class="mt-4 text-xl md:text-2xl font-extrabold text-navy-900 tracking-tight">AI / ML Engineer</h3>
+                <ul class="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-sm text-muted">
+                  <li class="inline-flex items-center gap-1.5"><svg class="w-4 h-4 text-accent-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2M2 13h20"/></svg>1–3 years</li>
+                  <li class="inline-flex items-center gap-1.5"><svg class="w-4 h-4 text-accent-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>Full-time</li>
+                  <li class="inline-flex items-center gap-1.5"><svg class="w-4 h-4 text-accent-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Ahmedabad (On-site)</li>
+                </ul>
+                <p class="mt-4 text-muted leading-relaxed max-w-2xl">Build practical AI features such as chatbots, document reading and smart search for Indian SMEs.</p>
+                <ul class="mt-4 flex flex-wrap gap-2" aria-label="Key skills">
+                  <li class="rounded-full bg-canvas border border-line px-3 py-1 text-xs font-medium text-navy-900">Python</li><li class="rounded-full bg-canvas border border-line px-3 py-1 text-xs font-medium text-navy-900">LLMs</li><li class="rounded-full bg-canvas border border-line px-3 py-1 text-xs font-medium text-navy-900">LangChain</li><li class="rounded-full bg-canvas border border-line px-3 py-1 text-xs font-medium text-navy-900">Vector DBs</li><li class="rounded-full bg-canvas border border-line px-3 py-1 text-xs font-medium text-navy-900">FastAPI</li>
+                </ul>
+              </div>
+              <div class="grid sm:flex sm:flex-wrap lg:flex-col gap-3 lg:items-stretch lg:min-w-[190px]">
+                <button type="button" class="btn btn-primary btn-pill pl-6 pr-1.5 py-1.5 group justify-between" data-apply="AI / ML Engineer">
+                  Apply now
+                  <span class="w-9 h-9 rounded-full bg-accent-500 text-navy-950 grid place-items-center transition-transform duration-500 group-hover:rotate-[-45deg]"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                </button>
+                <button type="button" class="btn btn-outline btn-pill job-toggle" aria-expanded="false" aria-controls="job-ai-ml-engineer">
+                  <span data-toggle-text>View details</span>
+                  <span class="job-chevron transition-transform duration-300"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+                </button>
+              </div>
+            </div>
+            <div id="job-ai-ml-engineer" class="job-panel" hidden>
+              <div class="border-t border-line bg-canvas/60 p-6 md:p-8 grid gap-8 md:grid-cols-2">
+                <div>
+                  <h4 class="font-heading font-bold text-navy-900">What you'll do</h4>
+                  <ul class="mt-4 space-y-3 text-sm text-ink/80 leading-relaxed">
+                      <li class="flex gap-3"><span class="mt-1 w-5 h-5 shrink-0 rounded-full bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>Build AI features using large language models (LLMs)</span></li>
+                      <li class="flex gap-3"><span class="mt-1 w-5 h-5 shrink-0 rounded-full bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>Create chatbots and search over company documents (RAG)</span></li>
+                      <li class="flex gap-3"><span class="mt-1 w-5 h-5 shrink-0 rounded-full bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>Write Python APIs that the web and mobile apps can use</span></li>
+                      <li class="flex gap-3"><span class="mt-1 w-5 h-5 shrink-0 rounded-full bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>Test and measure the quality of AI answers</span></li>
+                  </ul>
+                </div>
+                <div>
+                  <h4 class="font-heading font-bold text-navy-900">What we're looking for</h4>
+                  <ul class="mt-4 space-y-3 text-sm text-ink/80 leading-relaxed">
+                      <li class="flex gap-3"><span class="mt-1 w-5 h-5 shrink-0 rounded-full bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>1–3 years of Python experience</span></li>
+                      <li class="flex gap-3"><span class="mt-1 w-5 h-5 shrink-0 rounded-full bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>Hands-on work with LLM APIs (OpenAI, Claude, Gemini or similar)</span></li>
+                      <li class="flex gap-3"><span class="mt-1 w-5 h-5 shrink-0 rounded-full bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>Basic knowledge of embeddings and vector databases</span></li>
+                      <li class="flex gap-3"><span class="mt-1 w-5 h-5 shrink-0 rounded-full bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>Curiosity to learn and try new AI tools</span></li>
+                  </ul>
+                  <p class="mt-6 text-sm text-muted"><span class="font-semibold text-navy-900">Good to have:</span> LangChain or LlamaIndex, Machine learning basics, Docker</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- admin fields: title, department, experience, job_type, location, openings, summary, skills[], responsibilities[], requirements[], good_to_have[], status (open/closed) -->
+          <article class="job card rounded-[1.75rem] overflow-hidden" data-job="qa-engineer" data-dept="Quality" data-reveal>
+            <div class="p-6 md:p-8 grid gap-6 lg:grid-cols-[1fr_auto] lg:items-center">
+              <div class="min-w-0">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="badge bg-emerald-50 text-emerald-700">Quality</span>
+                  <span class="badge badge-navy">1 opening</span>
+                </div>
+                <h3 class="mt-4 text-xl md:text-2xl font-extrabold text-navy-900 tracking-tight">QA Engineer (Manual + Automation)</h3>
+                <ul class="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-sm text-muted">
+                  <li class="inline-flex items-center gap-1.5"><svg class="w-4 h-4 text-accent-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2M2 13h20"/></svg>1–3 years</li>
+                  <li class="inline-flex items-center gap-1.5"><svg class="w-4 h-4 text-accent-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>Full-time</li>
+                  <li class="inline-flex items-center gap-1.5"><svg class="w-4 h-4 text-accent-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Ahmedabad (On-site)</li>
+                </ul>
+                <p class="mt-4 text-muted leading-relaxed max-w-2xl">Make sure every app we ship works the way clients expect, on every device, before it goes live.</p>
+                <ul class="mt-4 flex flex-wrap gap-2" aria-label="Key skills">
+                  <li class="rounded-full bg-canvas border border-line px-3 py-1 text-xs font-medium text-navy-900">Manual testing</li><li class="rounded-full bg-canvas border border-line px-3 py-1 text-xs font-medium text-navy-900">Selenium</li><li class="rounded-full bg-canvas border border-line px-3 py-1 text-xs font-medium text-navy-900">Postman</li><li class="rounded-full bg-canvas border border-line px-3 py-1 text-xs font-medium text-navy-900">Jira</li>
+                </ul>
+              </div>
+              <div class="grid sm:flex sm:flex-wrap lg:flex-col gap-3 lg:items-stretch lg:min-w-[190px]">
+                <button type="button" class="btn btn-primary btn-pill pl-6 pr-1.5 py-1.5 group justify-between" data-apply="QA Engineer (Manual + Automation)">
+                  Apply now
+                  <span class="w-9 h-9 rounded-full bg-accent-500 text-navy-950 grid place-items-center transition-transform duration-500 group-hover:rotate-[-45deg]"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                </button>
+                <button type="button" class="btn btn-outline btn-pill job-toggle" aria-expanded="false" aria-controls="job-qa-engineer">
+                  <span data-toggle-text>View details</span>
+                  <span class="job-chevron transition-transform duration-300"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+                </button>
+              </div>
+            </div>
+            <div id="job-qa-engineer" class="job-panel" hidden>
+              <div class="border-t border-line bg-canvas/60 p-6 md:p-8 grid gap-8 md:grid-cols-2">
+                <div>
+                  <h4 class="font-heading font-bold text-navy-900">What you'll do</h4>
+                  <ul class="mt-4 space-y-3 text-sm text-ink/80 leading-relaxed">
+                      <li class="flex gap-3"><span class="mt-1 w-5 h-5 shrink-0 rounded-full bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>Write test cases from requirements and designs</span></li>
+                      <li class="flex gap-3"><span class="mt-1 w-5 h-5 shrink-0 rounded-full bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>Test web and mobile apps manually and report clear bugs</span></li>
+                      <li class="flex gap-3"><span class="mt-1 w-5 h-5 shrink-0 rounded-full bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>Write automation tests for important flows</span></li>
+                      <li class="flex gap-3"><span class="mt-1 w-5 h-5 shrink-0 rounded-full bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>Test APIs with Postman before release</span></li>
+                  </ul>
+                </div>
+                <div>
+                  <h4 class="font-heading font-bold text-navy-900">What we're looking for</h4>
+                  <ul class="mt-4 space-y-3 text-sm text-ink/80 leading-relaxed">
+                      <li class="flex gap-3"><span class="mt-1 w-5 h-5 shrink-0 rounded-full bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>1–3 years of software testing experience</span></li>
+                      <li class="flex gap-3"><span class="mt-1 w-5 h-5 shrink-0 rounded-full bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>Good knowledge of testing types and the bug life cycle</span></li>
+                      <li class="flex gap-3"><span class="mt-1 w-5 h-5 shrink-0 rounded-full bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>Basic automation with Selenium or a similar tool</span></li>
+                      <li class="flex gap-3"><span class="mt-1 w-5 h-5 shrink-0 rounded-full bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>Patience and a sharp eye for detail</span></li>
+                  </ul>
+                  <p class="mt-6 text-sm text-muted"><span class="font-semibold text-navy-900">Good to have:</span> Cypress or Playwright, Performance testing, Mobile app testing</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- admin fields: title, department, experience, job_type, location, openings, summary, skills[], responsibilities[], requirements[], good_to_have[], status (open/closed) -->
+          <article class="job card rounded-[1.75rem] overflow-hidden" data-job="ui-ux-designer" data-dept="Design" data-reveal>
+            <div class="p-6 md:p-8 grid gap-6 lg:grid-cols-[1fr_auto] lg:items-center">
+              <div class="min-w-0">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="badge bg-amber-50 text-amber-700">Design</span>
+                  <span class="badge badge-navy">1 opening</span>
+                </div>
+                <h3 class="mt-4 text-xl md:text-2xl font-extrabold text-navy-900 tracking-tight">UI/UX Designer</h3>
+                <ul class="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-sm text-muted">
+                  <li class="inline-flex items-center gap-1.5"><svg class="w-4 h-4 text-accent-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2M2 13h20"/></svg>1–2 years</li>
+                  <li class="inline-flex items-center gap-1.5"><svg class="w-4 h-4 text-accent-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>Full-time</li>
+                  <li class="inline-flex items-center gap-1.5"><svg class="w-4 h-4 text-accent-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Ahmedabad (On-site)</li>
+                </ul>
+                <p class="mt-4 text-muted leading-relaxed max-w-2xl">Design simple, clean screens for websites, dashboards and mobile apps that real people find easy to use.</p>
+                <ul class="mt-4 flex flex-wrap gap-2" aria-label="Key skills">
+                  <li class="rounded-full bg-canvas border border-line px-3 py-1 text-xs font-medium text-navy-900">Figma</li><li class="rounded-full bg-canvas border border-line px-3 py-1 text-xs font-medium text-navy-900">Prototyping</li><li class="rounded-full bg-canvas border border-line px-3 py-1 text-xs font-medium text-navy-900">Design systems</li><li class="rounded-full bg-canvas border border-line px-3 py-1 text-xs font-medium text-navy-900">User research</li>
+                </ul>
+              </div>
+              <div class="grid sm:flex sm:flex-wrap lg:flex-col gap-3 lg:items-stretch lg:min-w-[190px]">
+                <button type="button" class="btn btn-primary btn-pill pl-6 pr-1.5 py-1.5 group justify-between" data-apply="UI/UX Designer">
+                  Apply now
+                  <span class="w-9 h-9 rounded-full bg-accent-500 text-navy-950 grid place-items-center transition-transform duration-500 group-hover:rotate-[-45deg]"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                </button>
+                <button type="button" class="btn btn-outline btn-pill job-toggle" aria-expanded="false" aria-controls="job-ui-ux-designer">
+                  <span data-toggle-text>View details</span>
+                  <span class="job-chevron transition-transform duration-300"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+                </button>
+              </div>
+            </div>
+            <div id="job-ui-ux-designer" class="job-panel" hidden>
+              <div class="border-t border-line bg-canvas/60 p-6 md:p-8 grid gap-8 md:grid-cols-2">
+                <div>
+                  <h4 class="font-heading font-bold text-navy-900">What you'll do</h4>
+                  <ul class="mt-4 space-y-3 text-sm text-ink/80 leading-relaxed">
+                      <li class="flex gap-3"><span class="mt-1 w-5 h-5 shrink-0 rounded-full bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>Design website, web app and mobile app screens in Figma</span></li>
+                      <li class="flex gap-3"><span class="mt-1 w-5 h-5 shrink-0 rounded-full bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>Create clickable prototypes for client reviews</span></li>
+                      <li class="flex gap-3"><span class="mt-1 w-5 h-5 shrink-0 rounded-full bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>Build and maintain design systems and style guides</span></li>
+                      <li class="flex gap-3"><span class="mt-1 w-5 h-5 shrink-0 rounded-full bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>Work with developers so the final product matches the design</span></li>
+                  </ul>
+                </div>
+                <div>
+                  <h4 class="font-heading font-bold text-navy-900">What we're looking for</h4>
+                  <ul class="mt-4 space-y-3 text-sm text-ink/80 leading-relaxed">
+                      <li class="flex gap-3"><span class="mt-1 w-5 h-5 shrink-0 rounded-full bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>1–2 years of UI/UX design experience</span></li>
+                      <li class="flex gap-3"><span class="mt-1 w-5 h-5 shrink-0 rounded-full bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>A strong portfolio (please share the link)</span></li>
+                      <li class="flex gap-3"><span class="mt-1 w-5 h-5 shrink-0 rounded-full bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>Very good Figma skills</span></li>
+                      <li class="flex gap-3"><span class="mt-1 w-5 h-5 shrink-0 rounded-full bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>Good understanding of layout, type and colour</span></li>
+                  </ul>
+                  <p class="mt-6 text-sm text-muted"><span class="font-semibold text-navy-900">Good to have:</span> HTML and Tailwind CSS basics, Motion design, Illustration</p>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- No matching role -->
+        <div class="mt-8 rounded-[1.75rem] border border-dashed border-navy-200 bg-white p-6 md:p-8 flex flex-col md:flex-row md:items-center gap-5 justify-between" data-reveal>
+          <div>
+            <p class="font-heading text-lg font-extrabold text-navy-900">Don't see the right role?</p>
+            <p class="mt-1 text-muted">Send us your resume anyway. We'll call you when a matching position opens.</p>
+          </div>
+          <button type="button" class="btn btn-outline btn-pill shrink-0" data-apply="General application">Send general application</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 4. HIRING PROCESS ===================== -->
+    <section class="px-3 sm:px-4">
+      <div class="relative overflow-hidden rounded-[2rem] md:rounded-[2.5rem] bg-navy-900 bg-grid text-white">
+        <div class="absolute -top-32 -right-24 w-[420px] h-[420px] rounded-full bg-accent-500/20 blur-3xl"></div>
+        <div class="container relative py-16 md:py-24">
+          <div class="max-w-2xl" data-reveal>
+            <span class="eyebrow !text-accent-400">How we hire</span>
+            <h2 class="mt-4 text-3xl md:text-[44px] font-extrabold tracking-tight leading-[1.1]">Simple, quick and transparent</h2>
+            <p class="mt-4 text-lg text-navy-100">Four steps, usually finished within 1 to 2 weeks. No long waits and no surprises.</p>
+          </div>
+          <ol class="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            <li class="relative rounded-[1.75rem] border border-white/10 bg-white/[0.05] p-6" data-reveal>
+              <span class="w-11 h-11 rounded-full bg-accent-500 text-navy-950 grid place-items-center font-heading font-extrabold">1</span>
+              <h3 class="mt-5 text-lg font-bold">Apply online</h3>
+              <p class="mt-2 text-sm text-navy-200 leading-relaxed">Fill the form below and upload your resume. It takes about 3 minutes.</p>
+            </li>
+            <li class="relative rounded-[1.75rem] border border-white/10 bg-white/[0.05] p-6" data-reveal>
+              <span class="w-11 h-11 rounded-full bg-white/10 text-accent-300 grid place-items-center font-heading font-extrabold">2</span>
+              <h3 class="mt-5 text-lg font-bold">HR call</h3>
+              <p class="mt-2 text-sm text-navy-200 leading-relaxed">Our HR team calls you within 3–5 working days for a short, friendly chat.</p>
+            </li>
+            <li class="relative rounded-[1.75rem] border border-white/10 bg-white/[0.05] p-6" data-reveal>
+              <span class="w-11 h-11 rounded-full bg-white/10 text-accent-300 grid place-items-center font-heading font-extrabold">3</span>
+              <h3 class="mt-5 text-lg font-bold">Technical round</h3>
+              <p class="mt-2 text-sm text-navy-200 leading-relaxed">A practical task or discussion with the team lead, in office or on video.</p>
+            </li>
+            <li class="relative rounded-[1.75rem] border border-white/10 bg-white/[0.05] p-6" data-reveal>
+              <span class="w-11 h-11 rounded-full bg-white/10 text-accent-300 grid place-items-center font-heading font-extrabold">4</span>
+              <h3 class="mt-5 text-lg font-bold">Offer & joining</h3>
+              <p class="mt-2 text-sm text-navy-200 leading-relaxed">Final talk with the founder, your offer letter, and a warm welcome on day one.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 5. APPLICATION FORM (one form for every role) ===================== -->
+    <section id="apply">
+      <div class="container py-20 md:py-28 grid gap-6 lg:gap-8 lg:grid-cols-[1.45fr_1fr] items-start">
+
+        <div class="relative rounded-[2rem] bg-white border border-line shadow-lift p-6 sm:p-8 md:p-10" id="apply-form">
+          <div data-form-body>
+            <span class="eyebrow">Apply now</span>
+            <h2 class="mt-3 text-2xl md:text-3xl font-extrabold text-navy-900 tracking-tight">Send your application</h2>
+            <p class="mt-2 text-muted">Fields marked <span class="text-red-500">*</span> are required.</p>
+
+            <!-- TODO: connect this form to the backend when ready (save to "Applications" + email HR). Resume = file upload. -->
+            <form class="mt-8 grid gap-5" novalidate data-apply-form>
+              <div>
+                <label class="field-label" for="a-position">Position you're applying for <span class="text-red-500">*</span></label>
+                <select id="a-position" name="position" class="field" required>
+                  <option value="">Select a position</option>
+                  <option>Java Developer</option>
+                  <option>React.js Developer</option>
+                  <option>AI / ML Engineer</option>
+                  <option>QA Engineer (Manual + Automation)</option>
+                  <option>UI/UX Designer</option>
+                  <option>Internship / Fresher</option>
+                  <option>General application</option>
+                </select>
+                <p class="field-error">Please choose a position.</p>
+              </div>
+
+              <div class="grid gap-5 sm:grid-cols-2">
+                <div>
+                  <label class="field-label" for="a-name">Full name <span class="text-red-500">*</span></label>
+                  <input id="a-name" name="name" class="field" type="text" required autocomplete="name" placeholder="Your name">
+                  <p class="field-error">Please enter your name.</p>
+                </div>
+                <div>
+                  <label class="field-label" for="a-phone">Phone / WhatsApp <span class="text-red-500">*</span></label>
+                  <input id="a-phone" name="phone" class="field" type="tel" required autocomplete="tel" placeholder="+91 98765 43210" pattern="[0-9+\s\-]{10,15}">
+                  <p class="field-error">Please enter a valid phone number.</p>
+                </div>
+                <div>
+                  <label class="field-label" for="a-email">Email <span class="text-red-500">*</span></label>
+                  <input id="a-email" name="email" class="field" type="email" required autocomplete="email" placeholder="you@example.com">
+                  <p class="field-error">Please enter a valid email address.</p>
+                </div>
+                <div>
+                  <label class="field-label" for="a-city">Current city</label>
+                  <input id="a-city" name="city" class="field" type="text" autocomplete="address-level2" placeholder="e.g. Ahmedabad">
+                </div>
+                <div>
+                  <label class="field-label" for="a-exp">Total experience <span class="text-red-500">*</span></label>
+                  <select id="a-exp" name="experience" class="field" required>
+                    <option value="">Select experience</option>
+                    <option>Fresher</option>
+                    <option>Less than 1 year</option>
+                    <option>1–2 years</option>
+                    <option>2–4 years</option>
+                    <option>4+ years</option>
+                  </select>
+                  <p class="field-error">Please choose your experience.</p>
+                </div>
+                <div>
+                  <label class="field-label" for="a-notice">Notice period</label>
+                  <select id="a-notice" name="notice_period" class="field">
+                    <option value="">Select notice period</option>
+                    <option>Immediate joiner</option>
+                    <option>15 days</option>
+                    <option>30 days</option>
+                    <option>60 days or more</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="field-label" for="a-ctc">Expected salary (per year)</label>
+                  <input id="a-ctc" name="expected_ctc" class="field" type="text" placeholder="e.g. ₹4.5 LPA">
+                </div>
+                <div>
+                  <label class="field-label" for="a-link">LinkedIn / Portfolio link</label>
+                  <input id="a-link" name="profile_link" class="field" type="url" placeholder="https://">
+                  <p class="field-error">Please enter a full link starting with https://</p>
+                </div>
+              </div>
+
+              <div>
+                <span class="field-label">Resume / CV <span class="text-red-500">*</span></span>
+                <label class="drop relative flex flex-col sm:flex-row items-center gap-4 p-5 cursor-pointer" data-drop>
+                  <input type="file" name="resume" accept=".pdf,.doc,.docx" class="sr-only" required data-resume>
+                  <span class="w-12 h-12 shrink-0 rounded-2xl bg-white border border-line text-accent-600 grid place-items-center" data-drop-icon><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m17 8-5-5-5 5M12 3v12"/></svg></span>
+                  <span class="flex-1 text-center sm:text-left min-w-0">
+                    <span class="block font-semibold text-navy-900 truncate" data-drop-title>Click to upload or drag your file here</span>
+                    <span class="block text-sm text-muted" data-drop-hint>PDF, DOC or DOCX, up to 5 MB</span>
+                  </span>
+                  <span class="btn btn-sm btn-outline btn-pill shrink-0" data-drop-btn>Browse</span>
+                </label>
+                <p class="field-error" data-drop-error>Please upload your resume (PDF, DOC or DOCX, up to 5 MB).</p>
+              </div>
+
+              <div>
+                <label class="field-label" for="a-message">Why do you want to join Qpaix?</label>
+                <textarea id="a-message" name="message" class="field min-h-[120px] resize-y" placeholder="A few lines about you, your best project, or anything you'd like us to know (optional)."></textarea>
+              </div>
+
+              <label class="flex items-start gap-3 text-sm text-muted cursor-pointer">
+                <input type="checkbox" name="consent" class="mt-0.5 w-4 h-4 rounded border-line accent-[#042439]" required data-consent>
+                <span>I agree that Qpaix can keep my details and resume to contact me about this and future job openings. <span class="text-red-500">*</span></span>
+              </label>
+              <p class="field-error -mt-3" data-consent-error>Please tick the box to continue.</p>
+
+              <div class="pt-2 flex flex-wrap items-center justify-between gap-4 border-t border-line">
+                <p class="flex items-center gap-2 text-xs text-muted pt-4">
+                  <svg class="w-4 h-4 text-emerald-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                  Your details are only seen by our HR team.
+                </p>
+                <button type="submit" class="btn btn-primary btn-pill pl-6 pr-1.5 py-1.5 group mt-4">
+                  Submit application
+                  <span class="w-9 h-9 rounded-full bg-accent-500 text-navy-950 grid place-items-center transition-transform duration-500 group-hover:rotate-[-45deg]"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Success message -->
+          <div class="py-10 text-center" data-form-success hidden tabindex="-1">
+            <span class="mx-auto w-20 h-20 rounded-full bg-emerald-50 text-emerald-600 grid place-items-center"><svg class="w-10 h-10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <h2 class="mt-6 text-2xl md:text-3xl font-extrabold text-navy-900">Thank you, <span data-success-name>there</span>!</h2>
+            <p class="mt-3 max-w-md mx-auto text-muted">We've received your application for <span class="font-semibold text-navy-900" data-success-role>this role</span>. Our HR team will review it and call you within 3–5 working days.</p>
+            <div class="mt-8 flex flex-wrap justify-center gap-3">
+              <a href="index.html" class="btn btn-outline btn-pill">Back to home</a>
+              <a href="about.html" class="btn btn-accent btn-pill">Meet the team</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right column -->
+        <div class="grid gap-4 lg:sticky lg:top-28">
+          <div class="relative overflow-hidden rounded-[2rem] bg-navy-900 bg-grid text-white p-7 md:p-8">
+            <div class="absolute -top-20 -right-20 w-56 h-56 rounded-full bg-accent-500/20 blur-3xl"></div>
+            <p class="relative font-heading text-xl font-extrabold">Tips for a strong application</p>
+            <ul class="relative mt-6 space-y-4">
+              <li class="flex gap-3"><span class="mt-0.5 w-6 h-6 shrink-0 rounded-full bg-accent-500 text-navy-950 grid place-items-center"><svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span class="text-sm text-navy-100 leading-relaxed">Keep your resume to 1–2 pages and list the projects you're proud of.</span></li>
+              <li class="flex gap-3"><span class="mt-0.5 w-6 h-6 shrink-0 rounded-full bg-accent-500 text-navy-950 grid place-items-center"><svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span class="text-sm text-navy-100 leading-relaxed">Add your GitHub, Behance or portfolio link if you have one.</span></li>
+              <li class="flex gap-3"><span class="mt-0.5 w-6 h-6 shrink-0 rounded-full bg-accent-500 text-navy-950 grid place-items-center"><svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span class="text-sm text-navy-100 leading-relaxed">Freshers: tell us about your college or personal projects.</span></li>
+            </ul>
+            <p class="relative mt-7 pt-6 border-t border-white/10 flex items-center gap-2 text-sm text-navy-100">
+              <svg class="w-4 h-4 text-accent-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+              We reply to every application within 5 working days.
+            </p>
+          </div>
+
+          <a href="mailto:info@qpaix.com?subject=Job%20application" class="c-card group flex items-center gap-4 rounded-[1.5rem] bg-white border border-line p-5 transition hover:-translate-y-[3px] hover:shadow-lift hover:border-accent-500/45">
+            <span class="icon-fill w-12 h-12 shrink-0 rounded-2xl bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span>
+            <span class="min-w-0"><span class="block text-xs text-muted">Prefer email? Send your resume to</span><span class="block font-semibold text-navy-900">info@qpaix.com</span></span>
+          </a>
+
+          <a href="tel:+917946059032" class="c-card group flex items-center gap-4 rounded-[1.5rem] bg-white border border-line p-5 transition hover:-translate-y-[3px] hover:shadow-lift hover:border-accent-500/45">
+            <span class="icon-fill w-12 h-12 shrink-0 rounded-2xl bg-accent-50 text-accent-600 grid place-items-center"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+            <span class="min-w-0"><span class="block text-xs text-muted">Have a question? Call our HR team</span><span class="block font-semibold text-navy-900">+91 79 4605 9032</span><span class="block text-xs text-muted mt-0.5">Mon – Sat, 10:00 AM – 7:00 PM</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 6. FAQ ===================== -->
+    <section class="bg-white">
+      <div class="container py-20 md:py-28 grid gap-12 lg:grid-cols-[0.8fr_1.2fr]">
+        <div class="lg:sticky lg:top-28 self-start" data-reveal>
+          <span class="eyebrow">Good to know</span>
+          <h2 class="mt-4 text-3xl md:text-[44px] font-extrabold text-navy-900 tracking-tight leading-[1.1]">Questions about joining</h2>
+          <p class="mt-4 text-lg text-muted">Anything else? Call us on <a href="tel:+917946059032" class="font-semibold text-navy-900 hover:text-accent-600">+91 79 4605 9032</a>.</p>
+        </div>
+        <div class="space-y-3">
+          <details class="faq rounded-[1.5rem] bg-canvas border border-line" data-reveal>
+            <summary class="flex items-center justify-between gap-4 p-5 md:p-6 font-semibold text-navy-900">Do you hire freshers or interns?
+              <span class="faq-icon shrink-0 w-9 h-9 rounded-full bg-white grid place-items-center text-lg transition-transform">+</span></summary>
+            <p class="px-5 md:px-6 pb-6 -mt-1 text-muted leading-relaxed">Yes. We take freshers and interns a few times a year. Choose "Internship / Fresher" in the form and tell us about your projects or college work.</p>
+          </details>
+          <details class="faq rounded-[1.5rem] bg-canvas border border-line" data-reveal>
+            <summary class="flex items-center justify-between gap-4 p-5 md:p-6 font-semibold text-navy-900">Is this work from office or remote?
+              <span class="faq-icon shrink-0 w-9 h-9 rounded-full bg-white grid place-items-center text-lg transition-transform">+</span></summary>
+            <p class="px-5 md:px-6 pb-6 -mt-1 text-muted leading-relaxed">All roles are full-time and work from our office in Navrangpura, Ahmedabad. We believe a small team learns fastest when it sits together.</p>
+          </details>
+          <details class="faq rounded-[1.5rem] bg-canvas border border-line" data-reveal>
+            <summary class="flex items-center justify-between gap-4 p-5 md:p-6 font-semibold text-navy-900">How long does the hiring process take?
+              <span class="faq-icon shrink-0 w-9 h-9 rounded-full bg-white grid place-items-center text-lg transition-transform">+</span></summary>
+            <p class="px-5 md:px-6 pb-6 -mt-1 text-muted leading-relaxed">Usually 1 to 2 weeks from your application to the offer letter. We keep you updated at every step.</p>
+          </details>
+          <details class="faq rounded-[1.5rem] bg-canvas border border-line" data-reveal>
+            <summary class="flex items-center justify-between gap-4 p-5 md:p-6 font-semibold text-navy-900">I don't see a role that fits me. Can I still apply?
+              <span class="faq-icon shrink-0 w-9 h-9 rounded-full bg-white grid place-items-center text-lg transition-transform">+</span></summary>
+            <p class="px-5 md:px-6 pb-6 -mt-1 text-muted leading-relaxed">Of course. Choose "General application" in the form. We keep good profiles and call you when a matching role opens.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/components.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/careers.js"></script>
+</body>
+</html>
