@@ -1,7 +1,7 @@
 # Qpaix Website Redesign – Project Handoff
 
 > **For the AI assistant reading this:** this file is the complete context of the project so far
-> (last updated **2026-12-14**). Read it fully before making any change. The owner may continue from a
+> (last updated **2026-12-15**, admin demo). Read it fully before making any change. The owner may continue from a
 > different account, with only this file and the project folder, so do not ask them to repeat anything
 > written here.
 
@@ -44,7 +44,7 @@
 - **Address:** 14th Floor, D&C Dynasty, Near Stadium Circle, C.G. Road, Swastik Society, Navrangpura, Ahmedabad, Gujarat 380009
 - **Hours:** Mon – Sat, 10:00 AM – 7:00 PM (to confirm)
 - **LinkedIn:** https://www.linkedin.com/company/qpaix-infitech-private-limited/ · Instagram / Facebook / YouTube URLs still `#`
-- **CEO:** **Parth Modi** – Founder & CEO (photo, message, phone, email still dummy)
+- **No CEO / leadership content anywhere on the site.** The owner asked on 2026-12-15 to remove it completely (no CEO name, photo, message or contact). Do not add it back.
 
 ### Team (About page, in this order)
 Rinkal Rathod (Java Developer), Hiten Jadavra (Java Developer), Darshan Ranpariya (Java Developer),
@@ -101,16 +101,18 @@ Every page has `<div id="site-header"></div>` … `<div id="site-footer"></div>`
 
 | Page | File | Notes |
 |---|---|---|
-| Home | `index.html` | Hero slider (3 slides; each "Explore service" → its service page), About collage, Services switcher, Why Qpaix bento, Process, **Selected work** bento (3 cards → `portfolio/<slug>.html`), Tech marquee, Insights. `css/home-v2.css`, `js/home-v2.js`. |
+| Home | `index.html` | Hero slider (3 slides; each "Explore service" → its service page), About collage, Services switcher, Why Qpaix bento, Process, **Selected work** bento (3 cards → `portfolio/<slug>.html`), Tech marquee (each pill has the real logo in original brand colours in a small white circle, 2026-12-15; files in `img/tech/`: 15 from Devicon, OpenAI + Power BI from Simple Icons; React Native reuses react.svg), Insights. `css/home-v2.css`, `js/home-v2.js`. |
 | Home V1 | `_archive/version-1/index-v2.html` | **Archived** 2026-12-11. `_archive/version-1/NOTES.md` says how to restore. Old live link `/index-v2.html` now shows Coming soon. |
-| About | `about.html` | Banner (3 team photos cross-fade), story + stats, CEO message, mission/vision, values, journey, team slider (`#team`), office + map. **Edit directly** (no generator). |
-| Contact | `contact.html` | Form: **"Select a service" dropdown** (`#c-service`) + **budget dropdown** (row 1), timeline + source (row 2), message, NDA checkbox. Validation + thank-you (not connected). `contact.html?service=Cloud%20Services` pre-selects the service. Right column cards all 16px apart. |
+| About | `about.html` | Banner (3 team photos cross-fade), story + stats, mission/vision, values, journey, team slider (`#team`), office + map. **Edit directly** (no generator). |
+| Contact | `contact.html` | Form: **"Select a service" dropdown** (`#c-service`) + **budget dropdown** (row 1), timeline + source (row 2), message, NDA checkbox. Validation + thank-you. **Connected 2026-12-15:** POSTs JSON to `/api/contact` (Vercel function `api/contact.js`, Resend REST API, no npm) → email to hr@qpaix.com (reply-to = visitor) + visitor auto-reply once qpaix.com is verified in Resend. Spam: hidden `website` field + 3-second check. Shows a red error with email/phone if sending fails. Setup steps for the owner: **`docs/contact-form-setup.md`** (needs `RESEND_API_KEY` in Vercel env; `CONTACT_TO`, `CONTACT_FROM` optional). Local: `CONTACT_DRY_RUN=1 node .claude/serve.js` (serve.js now runs `api/*.js`). `contact.html?service=Cloud%20Services` pre-selects the service. Right column cards all 16px apart. |
 | Blog list / details | `blog.html`, `blog/<slug>.html` (9) | Featured post, category chips, search. Details: cover hero, share rail, TOC, progress bar. `css/blog.css`, `js/blog.js`. |
-| Services | `services.html` + `services/<slug>.html` (7) | Overview: banner, bento of 7 cards, "Not sure which service" box, process, engagement models, tech, FAQ. Detail: image hero + "Get a free quote" (→ contact with service pre-selected), overview, 6 offers, **"Why Qpaix" navy box and "How we work" 4 step cards as separate sections**, technologies, related projects (→ case studies; "View all work" → `portfolio.html?service=<slug>`), FAQ, other services. |
+| Services | `services.html` + `services/<slug>.html` (7) | Overview: banner, bento of 7 cards, "Not sure which service" box, process, engagement models, tech, FAQ. Detail: image hero + "Get a free quote" (→ contact with service pre-selected), overview, 6 offers, **"Why Qpaix" navy box and "How we work" 4 step cards as separate sections**, technologies (pills with logos, see below), related projects (→ case studies; "View all work" → `portfolio.html?service=<slug>`), FAQ, other services. |
 | Careers | `careers.html` | Banner ("We're hiring for 5 roles"), perks, **5 dummy jobs** (Java ×2 openings, React, AI/ML, QA, UI/UX) with "View details" toggle, **one common apply form** (`#apply`; "Apply now" picks the role, scrolls, focuses), resume drop zone, HR email + call cards, hiring steps, FAQ. `careers.html?role=<slug>` works. `js/careers.js`. |
 | Portfolio | `portfolio.html` + `portfolio/<slug>.html` (9) | **Blog-style list:** banner + stats, **big "Featured project" card** under the hero (project with `featured: true`), "All projects" heading + service filter chips (`js/portfolio.js`, `?service=<slug>`), 3-col cards, client voices, industries. Detail: image hero, facts card (client, industry → `industries.html#…`, service → service page, location, duration, team) + 3 results, challenge vs solution, 4 key features, result + tech + testimonial, prev/next, 3 more projects. |
 | Industries | `industries.html` | **One page**, 8 blocks with anchors `#healthcare #education #agriculture #manufacturing #real-estate #retail #logistics #finance`. Banner, tile picker (jump links), each block: photo + stat, tagline, challenges, "What we build" (stacked under challenges – fixed a text overflow), related services, CTA + case-study link. Why Qpaix, FAQ. |
 | Life at Qpaix | `team.html` | Footer link. Hero + photo collage, stats card, culture (6), **gallery** (20 photos, filter + **lightbox**, `js/team.js`), stories (trek, Della Adventure Park, box cricket, Christmas), recognition (award photos), "A day at Qpaix" (10:00–19:00), team voices (dummy quotes: Savan, Sahil, Avinash), perks + join us → careers. **Real photos** from the old site in `img/life/` (resized ≤1400px; white borders cropped from lonavala/mahabaleshwar). Old site videos return 404, so not used. |
+| Privacy Policy / Terms | `privacy-policy.html`, `terms.html` | Built 2026-12-15 by `build-legal.js`. Same layout: navy banner ("Last updated" chip), sticky "On this page" list on desktop (highlights the current section), "In short" summary box, numbered sections, navy contact box, link to the other legal page. Text matches what the site really does: contact / careers / newsletter fields, services used (Vercel, Google Fonts, Google Maps, Tailwind CDN, Unsplash), no tracking cookies, Indian law (IT Act 2000, DPDP Act 2023), courts in Ahmedabad. TODO comments: confirm retention periods; add the Grievance Officer name if one is appointed. |
+| Admin panel (DEMO) | `admin/index.html` (login), `admin/dashboard.html` | Built 2026-12-15 for the sir's demo. **Front-end only, no real security.** Footer link "Admin Login" (lock icon, opens a new tab) → `/admin/index.html`. Login set in `admin/js/admin-auth.js` (`DEMO`: admin@qpaix.com / admin@123, set by the owner 2026-12-15; the demo-access hint box was removed from the login page). Dashboard: overview (counts, quick "New …" buttons, recently updated, reset demo data, forms note), and 4 modules Blog posts, Portfolio, Team members, Job openings with search, status + category filter, add / edit (side drawer, required-field checks, auto URL slug, image upload or link, featured toggle), status switch (Published/Draft, Active/Hidden, Open/Closed) and delete with confirm. Seed data = current site content in `admin/js/demo-data.js` (rebuild: `build-admin-demo-data.js`). Changes are saved only in the browser (localStorage) and do **not** change the website pages. `admin/js/admin.js` describes each module once in `MODULES`. Pages have `noindex`. Header button left of the page title: on desktop it collapses the sidebar to icons only (84px, Q mark, tooltips; remembered in localStorage `qpaix-admin-collapsed`), on phones/tablets it opens the sidebar. |
 | Coming soon | `404.html` | Vercel serves it for missing pages (absolute paths). |
 | Style guide | `style-guide.html` | Internal reference. |
 
@@ -119,8 +121,9 @@ Every page has `<div id="site-header"></div>` … `<div id="site-footer"></div>`
 ## 6. Admin-panel readiness
 
 Every repeated item uses **one HTML template** with an `<!-- … admin fields: … -->` comment.
-Field list for backend developers: **`docs/cms-fields.md`** – 1 Blog posts, 2 Blog categories, 3 Team, 4 CEO,
-5 Portfolio, 6 Contact form, 7 Job openings, 8 Job applications, 9 Services, 10 Industries, 11 Life at Qpaix.
+Field list for backend developers: **`docs/cms-fields.md`** – 1 Blog posts, 2 Blog categories, 3 Team,
+4 Portfolio, 5 Contact form, 6 Job openings, 7 Job applications, 8 Services, 9 Industries, 10 Life at Qpaix.
+Legal pages are not in the admin panel.
 Keep adding a section there for every new collection.
 
 ---
@@ -150,8 +153,9 @@ _archive/version-1/  _archive/version-3/   removed home versions (+ NOTES.md)
 | `node .claude/generators/build-portfolio.js .` | `portfolio.html`, `portfolio/*.html` | `portfolio-data.js` |
 | `node .claude/generators/build-industries.js .` | `industries.html` | `industries-data.js` |
 | `node .claude/generators/build-team.js .` | `team.html` | inside the file |
+| `node .claude/generators/build-legal.js .` | `privacy-policy.html`, `terms.html` | inside the file (update `UPDATED` date when the text changes) |
 
-Shared icons: `icons.js`. **Edit generated pages through their generator** (a direct edit is lost on the next run).
+Shared icons: `icons.js`. **Technology logos:** `tech-logos.js` maps every technology name to `img/tech/<file>.svg` (used by `build-services.js` → `techPill()`; Home marquee uses the same files). 63 files: brand logos in original colours from Devicon / Simple Icons; concepts and brands with no free logo (Tableau, Excel, Microsoft 365, Google Workspace, Nessus, LlamaIndex, Pinecone, Pix4D, DroneDeploy, LoRaWAN, Tally API, Multispectral sensors, Thermal cameras, RTK GPS, Firewalls, Endpoint security, ISO 27001, DPDP Act, Zero Trust) use a simple navy outline icon. A name missing from the map shows a plain pill. When adding a technology, add its logo file + map line. **Edit generated pages through their generator** (a direct edit is lost on the next run).
 `about.html`, `contact.html`, `blog.html`, `index.html` are plain HTML – edit directly.
 
 ⚠️ `.gitignore` contains `.claude/`, so **the generators are NOT on GitHub**. They exist only in this folder.
@@ -183,28 +187,36 @@ move them to a tracked folder like `tools/generators/`.)
 8. **2026-12-13:** this handoff file updated for continuing from another account.
 9. **2026-12-14:** status check. GitHub has no new commits after `eb65409`. All work from 2026-12-11 onwards is still only
    local and uncommitted (list in section 9), so the Vercel site does not show it yet.
+10. **2026-12-15:** CEO / leadership content removed from the whole site at the owner's request: the CEO message section on `about.html` (photo, quote, name, dummy phone and ceo@qpaix.com) and its CSS; "founder" / "CEO" lines on Careers and Life at Qpaix (via their generators). Clients' own titles in case-study testimonials (e.g. "CEO, Farmer Producer Company") were kept, as they are not about Qpaix. `docs/cms-fields.md` section renumbered (no CEO module). Privacy Policy and Terms built with `build-legal.js`. Checked in the browser at 1366, 768 and 375 px: no sideways scroll, no console errors.
+11. **2026-12-15:** demo admin panel built in `admin/` + "Admin Login" link in the footer bottom bar (`js/components.js`, pill and light footers). Checked at 1366, 768 and 375 px: login (wrong + right password), add / edit / delete / status switch / image upload, logout and the login guard. Test data was cleared afterwards.
+12. **2026-12-15:** contact form connected to hr@qpaix.com (Option 2: Vercel function + Resend). Tested locally: function unit cases (missing key 503, invalid 422, honeypot/too-fast ignored, Resend failure 502, escaping, auto-reply only with a verified sender) and the form end to end in dry-run, desktop + mobile. Real sending is only testable on Vercel after the owner adds RESEND_API_KEY. Privacy Policy lists Resend.
 
 ---
 
 ## 9. Current status & what is left
 
 **Nothing from 2026-12-11 onwards is committed.** Uncommitted: contact.html, css/style.css, docs/cms-fields.md, index.html,
-js/components.js, index-v2.html (deleted → archived), and new: PROJECT-HANDOFF.md, _archive/version-1/, careers.html,
+js/components.js, index-v2.html (deleted → archived), about.html, and new: api/, docs/contact-form-setup.md, admin/, PROJECT-HANDOFF.md, privacy-policy.html, terms.html, _archive/version-1/, careers.html,
 services.html, services/, portfolio.html, portfolio/, industries.html, team.html, js/careers.js, js/portfolio.js, js/team.js, img/life/.
 The owner commits and pushes.
 
 ### Pages still to build
-1. **Privacy Policy** (`privacy-policy.html`) and **Terms & Conditions** (`terms.html`) – linked from the footer.
+None. All pages linked from the header and footer exist (2026-12-15). Next phase: backend / admin panel.
 
 ### Content still dummy / needed from the owner
-CEO photo, message, phone, email · real team photos (4:5) + LinkedIn URLs · Instagram/Facebook/YouTube URLs ·
+Real team photos (4:5) + LinkedIn URLs · Instagram/Facebook/YouTube URLs ·
 real stats (years, projects, repeat %, team size) · client logos · **real case studies** (9 dummy projects) ·
 **real job openings** (5 dummy) · service stats/projects · industries text · Life at Qpaix numbers, perks, team quotes,
 photo captions (some festival names were guessed) · founding year · confirm WhatsApp, office hours, HR email/phone.
 
+### Backend decisions so far
+- **2026-12-15:** management chose **Option A: Git-based CMS** (content as files in GitHub, admin at /admin, no database / API server). Suggested tool: Decap CMS (login with GitHub). **Not connected to GitHub yet**: the owner asked for a front-end demo admin first (built, see section 5).
+- **2026-12-15:** every website form (contact, careers apply, newsletter) must send its email to **hr@qpaix.com**.
+- The owner is a web / UI-UX designer, not a backend developer: prefer options with the least custom code. Final backend choice still to be confirmed with management.
+
 ### Technical to-dos before launch
 - Replace Tailwind Play CDN with a **Tailwind CLI build**.
-- Connect forms (contact, careers apply + resume upload, newsletter, helpful votes) to the backend.
+- Connect forms: **contact done (needs Resend key on Vercel)**; still to do: careers apply + resume upload, newsletter, helpful votes (same pattern: `api/<name>.js`).
 - Build backend / CMS per `docs/cms-fields.md` (after the CEO decision).
 
 ### Review findings (2026-12-10, still open)
