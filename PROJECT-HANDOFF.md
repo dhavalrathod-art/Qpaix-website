@@ -65,6 +65,7 @@ Photos are dummy Unsplash portraits; LinkedIn URLs are `#`. Company has 30+ empl
 | `accent-500` (`-50…700`) | #06B6D4 | CTAs, highlights (navy text on cyan, never white on cyan) |
 | `canvas` · `ink` · `muted` · `line` | #F5F8FB · #0F172A · #64748B · #E2E8F0 | light bg · text · secondary text · borders |
 
+- **Favicon (2026-12-17):** owner's white Q mark `img/q-fav.png` on brand navy #042439 → `favicon.ico` (16/32/48, site root), `img/favicon/` favicon-16/32/48.png (rounded square), apple-touch-icon.png (180, full square), icon-192/512.png. Every page and every generator head has 3 tags: icon .ico, icon 32 png, apple-touch-icon. Made with PowerShell System.Drawing (no npm).
 - **Fonts:** headings *Plus Jakarta Sans* (`font-heading`), body *Inter*.
 - **Reusable classes (`css/style.css`):** `.btn` + `.btn-primary / -accent / -outline / -outline-light / -ghost`, `.btn-sm / -lg`,
   `.btn-pill` (used everywhere in V2), `.eyebrow`, `.badge`, `.badge-navy`, `.card`, `.card-hover`, `.field` / `.field-label`
